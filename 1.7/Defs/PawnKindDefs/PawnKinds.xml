@@ -185,6 +185,15 @@
 		<disallowedTraits>
 			<li>Brawler</li>
 		</disallowedTraits>
+		<modExtensions>
+			<li Class="GW4KArmor.DefaultPaletteExtension">
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(44, 44, 48)</colorC>
+				</defaultPalette>
+			</li>
+		</modExtensions>
 	</PawnKindDef>
 
 	<PawnKindDef ParentName="GW_IW_Corvus">
@@ -208,6 +217,15 @@
 		<disallowedTraits>
 			<li>Brawler</li>
 		</disallowedTraits>
+		<modExtensions>
+			<li Class="GW4KArmor.DefaultPaletteExtension">
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(168, 118, 58)</colorB>
+					<colorC>(44, 44, 48)</colorC>
+				</defaultPalette>
+			</li>
+		</modExtensions>
 	</PawnKindDef>
 
 	<PawnKindDef ParentName="GW_IW_Aquila">
@@ -231,6 +249,15 @@
 		<disallowedTraits>
 			<li>Brawler</li>
 		</disallowedTraits>
+		<modExtensions>
+			<li Class="GW4KArmor.DefaultPaletteExtension">
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(44, 44, 48)</colorC>
+				</defaultPalette>
+			</li>
+		</modExtensions>
 	</PawnKindDef>
 
 	<PawnKindDef ParentName="GW_IW_MaximusHavoc">
@@ -253,6 +280,15 @@
 		<disallowedTraits>
 			<li>Brawler</li>
 		</disallowedTraits>
+		<modExtensions>
+			<li Class="GW4KArmor.DefaultPaletteExtension">
+				<defaultPalette>
+					<colorA>(78, 82, 88)</colorA>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(44, 44, 48)</colorC>
+				</defaultPalette>
+			</li>
+		</modExtensions>
 	</PawnKindDef>
 
 	<PawnKindDef ParentName="GW_IW_MaximusBreacher">
@@ -272,6 +308,15 @@
 				<range>11~13</range>
 			</li>
 		</skills>
+		<modExtensions>
+			<li Class="GW4KArmor.DefaultPaletteExtension">
+				<defaultPalette>
+					<colorA>(78, 82, 88)</colorA>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(44, 44, 48)</colorC>
+				</defaultPalette>
+			</li>
+		</modExtensions>
 	</PawnKindDef>
 
 	<PawnKindDef ParentName="GW_IW_CorvusRaptor">
@@ -291,10 +336,28 @@
 				<range>11~13</range>
 			</li>
 		</skills>
+		<modExtensions>
+			<li Class="GW4KArmor.DefaultPaletteExtension">
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(168, 118, 58)</colorB>
+					<colorC>(44, 44, 48)</colorC>
+				</defaultPalette>
+			</li>
+		</modExtensions>
 	</PawnKindDef>
 
 	<PawnKindDef ParentName="GW_IW_TerminatorRangedBase">
 		<defName>GW_IW_TerminatorRanged</defName>
+		<modExtensions>
+			<li Class="GW4KArmor.DefaultPaletteExtension">
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(44, 44, 48)</colorC>
+				</defaultPalette>
+			</li>
+		</modExtensions>
 	</PawnKindDef>
 
 	<PawnKindDef ParentName="GW_IW_Terminator">
@@ -314,6 +377,15 @@
 				<range>17~20</range>
 			</li>
 		</skills>
+		<modExtensions>
+			<li Class="GW4KArmor.DefaultPaletteExtension">
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(44, 44, 48)</colorC>
+				</defaultPalette>
+			</li>
+		</modExtensions>
 	</PawnKindDef>
 
 	<!-- Leader -->
@@ -329,6 +401,15 @@
 		<apparelMoney>25000~27000</apparelMoney>
 		<techHediffsChance>1</techHediffsChance>
 		<techHediffsMoney>15000~20000</techHediffsMoney>
+		<modExtensions>
+			<li Class="GW4KArmor.DefaultPaletteExtension">
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(44, 44, 48)</colorC>
+				</defaultPalette>
+			</li>
+		</modExtensions>
 	</PawnKindDef>
 
 </Defs>

@@ -49,8 +49,7 @@ colour, green the second and blue the third; black stays as painted.
 
 | Pieces | Colour 1 | Colour 2 | Colour 3 |
 | --- | --- | --- | --- |
-| Armour, helmets, jump pack | Iron (118, 123, 130) | Gold (205, 155, 60) | Red (200, 30, 30) |
-| Shoulder pads | Iron (118, 123, 130) | Black (44, 44, 48) | Hazard yellow (228, 172, 44) |
+| All armour | Iron (118, 123, 130) | Gold trim and hazard stripes (205, 155, 60) | Black shoulder pads (44, 44, 48) |
 
 For shoulder pads, `mask1` has one hazard pad and `mask2` has two black pads.
 The hazard pad is on the right shoulder of power armour and the left shoulder of Terminators.

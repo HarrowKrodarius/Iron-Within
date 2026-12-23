@@ -104,11 +104,11 @@
 		</apparel>
 		<comps>
 			<li Class="GW4KArmor.CompProperties_TriColorMask">
-				<palettePresets>GW_IW_ShoulderPadPalettes</palettePresets>
+				<palettePresets>GW_IW_ArmorPalettes</palettePresets>
 				<defaultPalette>
 					<colorA>(118, 123, 130)</colorA>
-					<colorB>(44, 44, 48)</colorB>
-					<colorC>(228, 172, 44)</colorC>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(44, 44, 48)</colorC>
 				</defaultPalette>
 			</li>
 		</comps>
@@ -125,11 +125,11 @@
 		</apparel>
 		<comps>
 			<li Class="GW4KArmor.CompProperties_TriColorMask">
-				<palettePresets>GW_IW_ShoulderPadPalettes</palettePresets>
+				<palettePresets>GW_IW_ArmorPalettes</palettePresets>
 				<defaultPalette>
 					<colorA>(118, 123, 130)</colorA>
-					<colorB>(44, 44, 48)</colorB>
-					<colorC>(228, 172, 44)</colorC>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(44, 44, 48)</colorC>
 				</defaultPalette>
 			</li>
 		</comps>
@@ -182,11 +182,11 @@
 		</apparel>
 		<comps>
 			<li Class="GW4KArmor.CompProperties_TriColorMask">
-				<palettePresets>GW_IW_ShoulderPadPalettes</palettePresets>
+				<palettePresets>GW_IW_ArmorPalettes</palettePresets>
 				<defaultPalette>
 					<colorA>(118, 123, 130)</colorA>
-					<colorB>(44, 44, 48)</colorB>
-					<colorC>(228, 172, 44)</colorC>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(44, 44, 48)</colorC>
 				</defaultPalette>
 			</li>
 		</comps>
@@ -203,11 +203,11 @@
 		</apparel>
 		<comps>
 			<li Class="GW4KArmor.CompProperties_TriColorMask">
-				<palettePresets>GW_IW_ShoulderPadPalettes</palettePresets>
+				<palettePresets>GW_IW_ArmorPalettes</palettePresets>
 				<defaultPalette>
 					<colorA>(118, 123, 130)</colorA>
-					<colorB>(44, 44, 48)</colorB>
-					<colorC>(228, 172, 44)</colorC>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(44, 44, 48)</colorC>
 				</defaultPalette>
 			</li>
 		</comps>
@@ -260,11 +260,11 @@
 		</apparel>
 		<comps>
 			<li Class="GW4KArmor.CompProperties_TriColorMask">
-				<palettePresets>GW_IW_ShoulderPadPalettes</palettePresets>
+				<palettePresets>GW_IW_ArmorPalettes</palettePresets>
 				<defaultPalette>
 					<colorA>(118, 123, 130)</colorA>
-					<colorB>(44, 44, 48)</colorB>
-					<colorC>(228, 172, 44)</colorC>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(44, 44, 48)</colorC>
 				</defaultPalette>
 			</li>
 		</comps>
@@ -281,11 +281,11 @@
 		</apparel>
 		<comps>
 			<li Class="GW4KArmor.CompProperties_TriColorMask">
-				<palettePresets>GW_IW_ShoulderPadPalettes</palettePresets>
+				<palettePresets>GW_IW_ArmorPalettes</palettePresets>
 				<defaultPalette>
 					<colorA>(118, 123, 130)</colorA>
-					<colorB>(44, 44, 48)</colorB>
-					<colorC>(228, 172, 44)</colorC>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(44, 44, 48)</colorC>
 				</defaultPalette>
 			</li>
 		</comps>
@@ -344,11 +344,11 @@
 		</apparel>
 		<comps>
 			<li Class="GW4KArmor.CompProperties_TriColorMask">
-				<palettePresets>GW_IW_ShoulderPadPalettes</palettePresets>
+				<palettePresets>GW_IW_ArmorPalettes</palettePresets>
 				<defaultPalette>
 					<colorA>(118, 123, 130)</colorA>
-					<colorB>(44, 44, 48)</colorB>
-					<colorC>(228, 172, 44)</colorC>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(44, 44, 48)</colorC>
 				</defaultPalette>
 			</li>
 		</comps>
