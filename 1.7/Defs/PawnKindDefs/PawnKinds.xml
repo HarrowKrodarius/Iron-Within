@@ -164,7 +164,7 @@
 
 	<!-- Pawns -->
 
-	<PawnKindDef ParentName="GW_IW_Maximus">
+	<PawnKindDef Name="GW_IW_LegionaryMaximusKind" ParentName="GW_IW_Maximus">
 		<defName>GW_IW_LegionaryMaximus</defName>
 		<label>Iron Warriors legionary</label>
 		<labelPlural>Iron Warriors legionaries</labelPlural>
@@ -196,7 +196,7 @@
 		</modExtensions>
 	</PawnKindDef>
 
-	<PawnKindDef ParentName="GW_IW_Corvus">
+	<PawnKindDef Name="GW_IW_LegionaryCorvusKind" ParentName="GW_IW_Corvus">
 		<defName>GW_IW_LegionaryCorvus</defName>
 		<label>Iron Warriors legionary</label>
 		<labelPlural>Iron Warriors legionaries</labelPlural>
@@ -228,7 +228,7 @@
 		</modExtensions>
 	</PawnKindDef>
 
-	<PawnKindDef ParentName="GW_IW_Aquila">
+	<PawnKindDef Name="GW_IW_LegionaryAquilaKind" ParentName="GW_IW_Aquila">
 		<defName>GW_IW_LegionaryAquila</defName>
 		<label>Iron Warriors legionary</label>
 		<labelPlural>Iron Warriors legionaries</labelPlural>
@@ -347,7 +347,7 @@
 		</modExtensions>
 	</PawnKindDef>
 
-	<PawnKindDef ParentName="GW_IW_TerminatorRangedBase">
+	<PawnKindDef Name="GW_IW_TerminatorRangedKind" ParentName="GW_IW_TerminatorRangedBase">
 		<defName>GW_IW_TerminatorRanged</defName>
 		<modExtensions>
 			<li Class="GW4KArmor.DefaultPaletteExtension">
@@ -360,7 +360,7 @@
 		</modExtensions>
 	</PawnKindDef>
 
-	<PawnKindDef ParentName="GW_IW_Terminator">
+	<PawnKindDef Name="GW_IW_TerminatorMeleeKind" ParentName="GW_IW_Terminator">
 		<defName>GW_IW_TerminatorMelee</defName>
 		<label>Iron Warriors Terminator</label>
 		<labelPlural>Iron Warriors Terminators</labelPlural>
@@ -386,6 +386,83 @@
 				</defaultPalette>
 			</li>
 		</modExtensions>
+	</PawnKindDef>
+
+	<!-- The same marines with other helmets and shoulder pads. Combat Extended ammunition and colours come from the copied kind. -->
+
+	<PawnKindDef ParentName="GW_IW_LegionaryMaximusKind">
+		<defName>GW_IW_LegionaryMaximus_Skull</defName>
+		<apparelRequired Inherit="False">
+			<li>GW_IW_Fibrovest</li>
+			<li>GW_IW_MaximusArmor</li>
+			<li>GW_IW_MaximusHelmet_Skull</li>
+			<li>GW_IW_MaximusShoulderPads</li>
+			<li>GW_IW_MaximusBackpack</li>
+		</apparelRequired>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="GW_IW_LegionaryMaximusKind">
+		<defName>GW_IW_LegionaryMaximus_Studded</defName>
+		<apparelRequired Inherit="False">
+			<li>GW_IW_Fibrovest</li>
+			<li>GW_IW_MaximusArmor</li>
+			<li>GW_IW_MaximusHelmet_Studded</li>
+			<li>GW_IW_MaximusShoulderPads_Studded</li>
+			<li>GW_IW_MaximusBackpack</li>
+		</apparelRequired>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="GW_IW_LegionaryCorvusKind">
+		<defName>GW_IW_LegionaryCorvus_Skull</defName>
+		<apparelRequired Inherit="False">
+			<li>GW_IW_Fibrovest</li>
+			<li>GW_IW_CorvusArmor</li>
+			<li>GW_IW_CorvusHelmet_Skull</li>
+			<li>GW_IW_CorvusShoulderPads</li>
+			<li>GW_IW_CorvusBackpack</li>
+		</apparelRequired>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="GW_IW_LegionaryAquilaKind">
+		<defName>GW_IW_LegionaryAquila_Plain</defName>
+		<apparelRequired Inherit="False">
+			<li>GW_IW_Fibrovest</li>
+			<li>GW_IW_AquilaArmor</li>
+			<li>GW_IW_AquilaHelmet</li>
+			<li>GW_IW_AquilaShoulderPads_Studded</li>
+			<li>GW_IW_AquilaBackpack</li>
+		</apparelRequired>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="GW_IW_LegionaryAquilaKind">
+		<defName>GW_IW_LegionaryAquila_Skull</defName>
+		<apparelRequired Inherit="False">
+			<li>GW_IW_Fibrovest</li>
+			<li>GW_IW_AquilaArmor</li>
+			<li>GW_IW_AquilaHelmet_Skull</li>
+			<li>GW_IW_AquilaShoulderPads_Studded</li>
+			<li>GW_IW_AquilaBackpack</li>
+		</apparelRequired>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="GW_IW_TerminatorRangedKind">
+		<defName>GW_IW_TerminatorRanged_Lensed</defName>
+		<apparelRequired Inherit="False">
+			<li>GW_IW_Fibrovest</li>
+			<li>GW_IW_TerminatorArmor</li>
+			<li>GW_IW_TerminatorHelmet_Lensed</li>
+			<li>GW_IW_TerminatorShoulderPads</li>
+		</apparelRequired>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="GW_IW_TerminatorMeleeKind">
+		<defName>GW_IW_TerminatorMelee_Lensed</defName>
+		<apparelRequired Inherit="False">
+			<li>GW_IW_Fibrovest</li>
+			<li>GW_IW_TerminatorArmor</li>
+			<li>GW_IW_TerminatorHelmet_Lensed</li>
+			<li>GW_IW_TerminatorShoulderPads</li>
+		</apparelRequired>
 	</PawnKindDef>
 
 	<!-- Leader -->

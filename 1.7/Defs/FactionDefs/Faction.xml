@@ -94,13 +94,19 @@
 				<kindDef>Combat</kindDef>
 				<commonality>4</commonality>
 				<options>
-					<GW_IW_LegionaryMaximus>5</GW_IW_LegionaryMaximus>
-					<GW_IW_LegionaryCorvus>5</GW_IW_LegionaryCorvus>
-					<GW_IW_LegionaryAquila>5</GW_IW_LegionaryAquila>
+					<GW_IW_LegionaryMaximus>2</GW_IW_LegionaryMaximus>
+					<GW_IW_LegionaryMaximus_Skull>1.5</GW_IW_LegionaryMaximus_Skull>
+					<GW_IW_LegionaryMaximus_Studded>1.5</GW_IW_LegionaryMaximus_Studded>
+					<GW_IW_LegionaryCorvus>2.5</GW_IW_LegionaryCorvus>
+					<GW_IW_LegionaryCorvus_Skull>2.5</GW_IW_LegionaryCorvus_Skull>
+					<GW_IW_LegionaryAquila>2</GW_IW_LegionaryAquila>
+					<GW_IW_LegionaryAquila_Plain>1.5</GW_IW_LegionaryAquila_Plain>
+					<GW_IW_LegionaryAquila_Skull>1.5</GW_IW_LegionaryAquila_Skull>
 					<GW_IW_Havoc>4</GW_IW_Havoc>
 					<GW_IW_Breacher>4</GW_IW_Breacher>
 					<GW_IW_Raptor>2</GW_IW_Raptor>
-					<GW_IW_TerminatorRanged>2</GW_IW_TerminatorRanged>
+					<GW_IW_TerminatorRanged>1</GW_IW_TerminatorRanged>
+					<GW_IW_TerminatorRanged_Lensed>1</GW_IW_TerminatorRanged_Lensed>
 					<GW_IW_Warsmith>1</GW_IW_Warsmith>
 				</options>
 			</li>
@@ -109,12 +115,18 @@
 				<kindDef>Combat</kindDef>
 				<commonality>2</commonality>
 				<options>
-					<GW_IW_LegionaryMaximus>5</GW_IW_LegionaryMaximus>
-					<GW_IW_LegionaryCorvus>5</GW_IW_LegionaryCorvus>
-					<GW_IW_LegionaryAquila>5</GW_IW_LegionaryAquila>
+					<GW_IW_LegionaryMaximus>2</GW_IW_LegionaryMaximus>
+					<GW_IW_LegionaryMaximus_Skull>1.5</GW_IW_LegionaryMaximus_Skull>
+					<GW_IW_LegionaryMaximus_Studded>1.5</GW_IW_LegionaryMaximus_Studded>
+					<GW_IW_LegionaryCorvus>2.5</GW_IW_LegionaryCorvus>
+					<GW_IW_LegionaryCorvus_Skull>2.5</GW_IW_LegionaryCorvus_Skull>
+					<GW_IW_LegionaryAquila>2</GW_IW_LegionaryAquila>
+					<GW_IW_LegionaryAquila_Plain>1.5</GW_IW_LegionaryAquila_Plain>
+					<GW_IW_LegionaryAquila_Skull>1.5</GW_IW_LegionaryAquila_Skull>
 					<GW_IW_Breacher>10</GW_IW_Breacher>
 					<GW_IW_Raptor>10</GW_IW_Raptor>
-					<GW_IW_TerminatorMelee>5</GW_IW_TerminatorMelee>
+					<GW_IW_TerminatorMelee>2.5</GW_IW_TerminatorMelee>
+					<GW_IW_TerminatorMelee_Lensed>2.5</GW_IW_TerminatorMelee_Lensed>
 				</options>
 			</li>
 			<!-- Terminator group -->
@@ -122,11 +134,18 @@
 				<kindDef>Combat</kindDef>
 				<commonality>1</commonality>
 				<options>
-					<GW_IW_LegionaryMaximus>5</GW_IW_LegionaryMaximus>
-					<GW_IW_LegionaryCorvus>5</GW_IW_LegionaryCorvus>
-					<GW_IW_LegionaryAquila>5</GW_IW_LegionaryAquila>
-					<GW_IW_TerminatorRanged>10</GW_IW_TerminatorRanged>
-					<GW_IW_TerminatorMelee>7</GW_IW_TerminatorMelee>
+					<GW_IW_LegionaryMaximus>2</GW_IW_LegionaryMaximus>
+					<GW_IW_LegionaryMaximus_Skull>1.5</GW_IW_LegionaryMaximus_Skull>
+					<GW_IW_LegionaryMaximus_Studded>1.5</GW_IW_LegionaryMaximus_Studded>
+					<GW_IW_LegionaryCorvus>2.5</GW_IW_LegionaryCorvus>
+					<GW_IW_LegionaryCorvus_Skull>2.5</GW_IW_LegionaryCorvus_Skull>
+					<GW_IW_LegionaryAquila>2</GW_IW_LegionaryAquila>
+					<GW_IW_LegionaryAquila_Plain>1.5</GW_IW_LegionaryAquila_Plain>
+					<GW_IW_LegionaryAquila_Skull>1.5</GW_IW_LegionaryAquila_Skull>
+					<GW_IW_TerminatorRanged>5</GW_IW_TerminatorRanged>
+					<GW_IW_TerminatorRanged_Lensed>5</GW_IW_TerminatorRanged_Lensed>
+					<GW_IW_TerminatorMelee>3.5</GW_IW_TerminatorMelee>
+					<GW_IW_TerminatorMelee_Lensed>3.5</GW_IW_TerminatorMelee_Lensed>
 					<GW_IW_Warsmith>1</GW_IW_Warsmith>
 				</options>
 			</li>
@@ -134,20 +153,31 @@
 			<li>
 				<kindDef>Peaceful</kindDef>
 				<options>
-					<GW_IW_LegionaryMaximus>1</GW_IW_LegionaryMaximus>
-					<GW_IW_LegionaryCorvus>1</GW_IW_LegionaryCorvus>
-					<GW_IW_LegionaryAquila>1</GW_IW_LegionaryAquila>
+					<GW_IW_LegionaryMaximus>0.4</GW_IW_LegionaryMaximus>
+					<GW_IW_LegionaryMaximus_Skull>0.3</GW_IW_LegionaryMaximus_Skull>
+					<GW_IW_LegionaryMaximus_Studded>0.3</GW_IW_LegionaryMaximus_Studded>
+					<GW_IW_LegionaryCorvus>0.5</GW_IW_LegionaryCorvus>
+					<GW_IW_LegionaryCorvus_Skull>0.5</GW_IW_LegionaryCorvus_Skull>
+					<GW_IW_LegionaryAquila>0.4</GW_IW_LegionaryAquila>
+					<GW_IW_LegionaryAquila_Plain>0.3</GW_IW_LegionaryAquila_Plain>
+					<GW_IW_LegionaryAquila_Skull>0.3</GW_IW_LegionaryAquila_Skull>
 				</options>
 			</li>
 			<!-- Base defence -->
 			<li>
 				<kindDef>Settlement</kindDef>
 				<options>
-					<GW_IW_LegionaryMaximus>5</GW_IW_LegionaryMaximus>
-					<GW_IW_LegionaryCorvus>5</GW_IW_LegionaryCorvus>
-					<GW_IW_LegionaryAquila>5</GW_IW_LegionaryAquila>
+					<GW_IW_LegionaryMaximus>2</GW_IW_LegionaryMaximus>
+					<GW_IW_LegionaryMaximus_Skull>1.5</GW_IW_LegionaryMaximus_Skull>
+					<GW_IW_LegionaryMaximus_Studded>1.5</GW_IW_LegionaryMaximus_Studded>
+					<GW_IW_LegionaryCorvus>2.5</GW_IW_LegionaryCorvus>
+					<GW_IW_LegionaryCorvus_Skull>2.5</GW_IW_LegionaryCorvus_Skull>
+					<GW_IW_LegionaryAquila>2</GW_IW_LegionaryAquila>
+					<GW_IW_LegionaryAquila_Plain>1.5</GW_IW_LegionaryAquila_Plain>
+					<GW_IW_LegionaryAquila_Skull>1.5</GW_IW_LegionaryAquila_Skull>
 					<GW_IW_Havoc>5</GW_IW_Havoc>
-					<GW_IW_TerminatorRanged>3</GW_IW_TerminatorRanged>
+					<GW_IW_TerminatorRanged>1.5</GW_IW_TerminatorRanged>
+					<GW_IW_TerminatorRanged_Lensed>1.5</GW_IW_TerminatorRanged_Lensed>
 				</options>
 			</li>
 		</pawnGroupMakers>
