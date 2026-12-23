@@ -35,7 +35,7 @@
 			<Insulation_Heat>10</Insulation_Heat>
 		</statBases>
 		<thingCategories Inherit="False">
-			<li>GW_IW_Apparel</li>
+			<li>GW_IW_Apparel_Other</li>
 		</thingCategories>
 		<tradeTags>
 			<li>GW_IW_Armor</li>

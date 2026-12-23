@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-	Item category for the Iron Warriors armour, below the GrimWorld apparel category of Core Imperialis.
+	Item categories for the Iron Warriors armour, below the GrimWorld category (GW_Apparel) of GrimWorld Framework.
+	Grouped by armour mark, like the Adeptus Astartes.
 -->
 <Defs>
 
@@ -8,6 +9,31 @@
 		<defName>GW_IW_Apparel</defName>
 		<label>Iron Warriors</label>
 		<parent>GW_Apparel</parent>
+	</ThingCategoryDef>
+	<ThingCategoryDef>
+		<defName>GW_IW_Apparel_Maximus</defName>
+		<label>Maximus</label>
+		<parent>GW_IW_Apparel</parent>
+	</ThingCategoryDef>
+	<ThingCategoryDef>
+		<defName>GW_IW_Apparel_Corvus</defName>
+		<label>Corvus</label>
+		<parent>GW_IW_Apparel</parent>
+	</ThingCategoryDef>
+	<ThingCategoryDef>
+		<defName>GW_IW_Apparel_Aquila</defName>
+		<label>Aquila</label>
+		<parent>GW_IW_Apparel</parent>
+	</ThingCategoryDef>
+	<ThingCategoryDef>
+		<defName>GW_IW_Apparel_Terminator</defName>
+		<label>Terminator</label>
+		<parent>GW_IW_Apparel</parent>
+	</ThingCategoryDef>
+	<ThingCategoryDef>
+		<defName>GW_IW_Apparel_Other</defName>
+		<label>other gear</label>
+		<parent>GW_IW_Apparel</parent>
 	</ThingCategoryDef>
 
 </Defs>

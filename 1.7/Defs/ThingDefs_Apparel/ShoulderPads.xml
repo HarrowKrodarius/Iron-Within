@@ -23,7 +23,7 @@
 		</graphicData>
 		<uiIconScale>1.0</uiIconScale>
 		<thingCategories Inherit="False">
-			<li>GW_IW_Apparel</li>
+			<li>GW_IW_Apparel_Other</li>
 		</thingCategories>
 		<tradeTags>
 			<li>GW_IW_Armor</li>
@@ -60,6 +60,9 @@
 	<!-- ===== Mark IV Maximus ===== -->
 
 	<ThingDef Abstract="True" Name="GW_IW_MaximusShoulderPadsBase" ParentName="GW_IW_ShoulderBase">
+		<thingCategories Inherit="False">
+			<li>GW_IW_Apparel_Maximus</li>
+		</thingCategories>
 		<description>Shoulder pads for Mark IV armor. Black plates in an iron rim, one of them marked with the yellow and black hazard stripes of the Legion.\n\nThe stripes are a warning. Few people get to read them twice.</description>
 		<recipeMaker>
 			<researchPrerequisite>GW_IW_PowerArmour</researchPrerequisite>
@@ -138,6 +141,9 @@
 	<!-- ===== Mark VI Corvus ===== -->
 
 	<ThingDef Abstract="True" Name="GW_IW_CorvusShoulderPadsBase" ParentName="GW_IW_ShoulderBase">
+		<thingCategories Inherit="False">
+			<li>GW_IW_Apparel_Corvus</li>
+		</thingCategories>
 		<description>Shoulder pads for Mark VI armor, black with an iron rim. The hazard stripes come from the Legion's siege engines and mark a warrior as part of the same machine.</description>
 		<recipeMaker>
 			<researchPrerequisite>GW_IW_PowerArmour</researchPrerequisite>
@@ -216,6 +222,9 @@
 	<!-- ===== Mark VII Aquila ===== -->
 
 	<ThingDef Abstract="True" Name="GW_IW_AquilaShoulderPadsBase" ParentName="GW_IW_ShoulderBase">
+		<thingCategories Inherit="False">
+			<li>GW_IW_Apparel_Aquila</li>
+		</thingCategories>
 		<description>Shoulder pads for Mark VII armor. The badge of the previous owner's Chapter has been cut away, and the pads were painted black with hazard stripes.</description>
 		<recipeMaker>
 			<researchPrerequisite>GW_IW_PowerArmour</researchPrerequisite>
@@ -294,6 +303,9 @@
 	<!-- ===== Terminator ===== -->
 
 	<ThingDef Abstract="True" Name="GW_IW_TerminatorShoulderPadsBase" ParentName="GW_IW_ShoulderBase">
+		<thingCategories Inherit="False">
+			<li>GW_IW_Apparel_Terminator</li>
+		</thingCategories>
 		<description>Massive shoulder plates for Terminator armor, with an iron rim and the hazard stripes of the Iron Warriors. The honor badge they once carried has been removed.</description>
 		<recipeMaker>
 			<researchPrerequisite>GW_IW_TerminatorArmour</researchPrerequisite>

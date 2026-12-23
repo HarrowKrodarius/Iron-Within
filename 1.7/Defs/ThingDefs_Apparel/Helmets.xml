@@ -6,7 +6,7 @@
 
 	<ThingDef Abstract="true" Name="GW_IW_HelmetBase" ParentName="ArmorHelmetMakeableBase">
 		<thingCategories Inherit="False">
-			<li>GW_IW_Apparel</li>
+			<li>GW_IW_Apparel_Other</li>
 		</thingCategories>
 		<techLevel>Spacer</techLevel>
 		<graphicData>
@@ -56,6 +56,9 @@
 
 	<ThingDef Name="GW_IW_MaximusHelmetBase" ParentName="GW_IW_HelmetBase">
 		<defName>GW_IW_MaximusHelmet</defName>
+		<thingCategories Inherit="False">
+			<li>GW_IW_Apparel_Maximus</li>
+		</thingCategories>
 		<label>Iron Warriors Maximus helmet</label>
 		<description>A Mark IV helmet with sealed air supply and auto-senses. The lenses glow red from behind bare iron plate.\n\nIron within, iron without.</description>
 		<graphicData>
@@ -134,6 +137,9 @@
 
 	<ThingDef Name="GW_IW_CorvusHelmetBase" ParentName="GW_IW_HelmetBase">
 		<defName>GW_IW_CorvusHelmet</defName>
+		<thingCategories Inherit="False">
+			<li>GW_IW_Apparel_Corvus</li>
+		</thingCategories>
 		<label>Iron Warriors Corvus helmet</label>
 		<description>A Mark VI helmet. The long snout holds extra filters and sensors, useful in the dust and gas of a long siege.</description>
 		<graphicData>
@@ -200,6 +206,9 @@
 
 	<ThingDef Name="GW_IW_AquilaHelmetBase" ParentName="GW_IW_HelmetBase">
 		<defName>GW_IW_AquilaHelmet</defName>
+		<thingCategories Inherit="False">
+			<li>GW_IW_Apparel_Aquila</li>
+		</thingCategories>
 		<label>Iron Warriors Mark VII helmet</label>
 		<description>A Mark VII helmet taken from a loyalist and refitted. The auto-senses still work. The prayers once etched on the inside have been filed away.</description>
 		<graphicData>
@@ -278,6 +287,9 @@
 
 	<ThingDef Name="GW_IW_TerminatorHelmetBase" ParentName="GW_IW_HelmetBase">
 		<defName>GW_IW_TerminatorHelmet</defName>
+		<thingCategories Inherit="False">
+			<li>GW_IW_Apparel_Terminator</li>
+		</thingCategories>
 		<label>Iron Warriors Terminator helmet</label>
 		<description>A thick helmet for Terminator armor, sunk between the shoulder plates. It can take a direct hit from most weapons a man can carry.</description>
 		<graphicData>

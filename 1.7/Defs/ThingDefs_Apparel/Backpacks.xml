@@ -7,7 +7,7 @@
 
 	<ThingDef Abstract="true" Name="GW_IW_BackpackBase" ParentName="GW_BackpackBase">
 		<thingCategories Inherit="False">
-			<li>GW_IW_Apparel</li>
+			<li>GW_IW_Apparel_Other</li>
 			<li>GW_Backpacks</li>
 		</thingCategories>
 		<techLevel>Spacer</techLevel>
@@ -52,6 +52,10 @@
 
 	<ThingDef ParentName="GW_IW_BackpackBase">
 		<defName>GW_IW_MaximusBackpack</defName>
+		<thingCategories Inherit="False">
+			<li>GW_IW_Apparel_Maximus</li>
+			<li>GW_Backpacks</li>
+		</thingCategories>
 		<label>Iron Warriors Maximus backpack</label>
 		<description>The power pack of a Mark IV suit. It feeds the armor's artificial muscles, cools the wearer and carries air for hostile worlds.\n\nThe Iron Warriors measure a siege in years, so their power packs are built to be serviced, not replaced.</description>
 		<graphicData>
@@ -95,6 +99,10 @@
 
 	<ThingDef ParentName="GW_IW_BackpackBase">
 		<defName>GW_IW_CorvusBackpack</defName>
+		<thingCategories Inherit="False">
+			<li>GW_IW_Apparel_Corvus</li>
+			<li>GW_Backpacks</li>
+		</thingCategories>
 		<label>Iron Warriors Corvus backpack</label>
 		<description>The power pack of a Mark VI suit. It powers the armor and carries reserve air and coolant.\n\nThe housing has been welded shut and reopened many times.</description>
 		<graphicData>
@@ -138,6 +146,10 @@
 
 	<ThingDef ParentName="GW_IW_BackpackBase">
 		<defName>GW_IW_AquilaBackpack</defName>
+		<thingCategories Inherit="False">
+			<li>GW_IW_Apparel_Aquila</li>
+			<li>GW_Backpacks</li>
+		</thingCategories>
 		<label>Iron Warriors Mark VII backpack</label>
 		<description>The power pack of a Mark VII suit, taken together with the armor it belongs to. Its machine spirit was not asked for an opinion.</description>
 		<graphicData>
