@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Space suit values and the EVA component of the Iron Warriors armour.
+	Loaded only with Save Our Ship 2 active (LoadFolders: IfModActive kentington.saveourship2).
+-->
+<Patch>
+
+	<!-- Armour -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[@Name="GW_IW_ArmorBase"]/equippedStatOffsets</xpath>
+		<value>
+			<HypoxiaResistance>0.75</HypoxiaResistance>
+			<DecompressionResistance>0.75</DecompressionResistance>
+			<VacuumSpeedMultiplier>4</VacuumSpeedMultiplier>
+		</value>
+	</Operation>
+
+	<!-- Armour: counts as a space suit -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[@Name="GW_IW_ArmorBase"]/comps</xpath>
+		<value>
+			<li>
+				<compClass>SaveOurShip2.CompEVA</compClass>
+			</li>
+		</value>
+	</Operation>
+
+	<!-- Helmets -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[@Name="GW_IW_HelmetBase"]/equippedStatOffsets</xpath>
+		<value>
+			<HypoxiaResistance>0.25</HypoxiaResistance>
+			<DecompressionResistance>0.25</DecompressionResistance>
+			<VacuumSpeedMultiplier>2</VacuumSpeedMultiplier>
+		</value>
+	</Operation>
+
+	<!-- Helmets: count as a space suit -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[@Name="GW_IW_HelmetBase"]</xpath>
+		<value>
+			<comps>
+				<li>
+					<compClass>SaveOurShip2.CompEVA</compClass>
+				</li>
+			</comps>
+		</value>
+	</Operation>
+
+</Patch>

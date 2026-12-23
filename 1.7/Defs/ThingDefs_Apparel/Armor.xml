@@ -30,10 +30,6 @@
 		</tradeTags>
 		<equippedStatOffsets>
 			<ToxicEnvironmentResistance>0.50</ToxicEnvironmentResistance>
-			<VacuumResistance MayRequire="ludeon.rimworld.odyssey">0.6</VacuumResistance>
-			<HypoxiaResistance MayRequire="kentington.saveourship2">0.75</HypoxiaResistance>
-			<DecompressionResistance MayRequire="kentington.saveourship2">0.75</DecompressionResistance>
-			<VacuumSpeedMultiplier MayRequire="kentington.saveourship2">4</VacuumSpeedMultiplier>
 		</equippedStatOffsets>
 		<apparel>
 			<drawData>
@@ -76,9 +72,6 @@
 					<colorB>(205, 155, 60)</colorB>
 					<colorC>(200, 30, 30)</colorC>
 				</defaultPalette>
-			</li>
-			<li MayRequire="kentington.saveourship2">
-				<compClass>SaveOurShip2.CompEVA</compClass>
 			</li>
 		</comps>
 		<modExtensions>

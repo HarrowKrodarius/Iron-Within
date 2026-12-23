@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Vacuum resistance of the Iron Warriors armour.
+	Loaded only with Odyssey active (LoadFolders: IfModActive Ludeon.RimWorld.Odyssey).
+-->
+<Patch>
+
+	<!-- Armour -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[@Name="GW_IW_ArmorBase"]/equippedStatOffsets</xpath>
+		<value>
+			<VacuumResistance>0.6</VacuumResistance>
+		</value>
+	</Operation>
+
+	<!-- Helmets -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[@Name="GW_IW_HelmetBase"]/equippedStatOffsets</xpath>
+		<value>
+			<VacuumResistance>0.3</VacuumResistance>
+		</value>
+	</Operation>
+
+	<!-- Backpacks -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[@Name="GW_IW_BackpackBase"]/equippedStatOffsets</xpath>
+		<value>
+			<VacuumResistance>0.2</VacuumResistance>
+		</value>
+	</Operation>
+
+</Patch>

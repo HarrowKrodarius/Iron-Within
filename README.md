@@ -28,6 +28,8 @@ GrimWorld Unofficial.
 | GrimWorld Framework | Required |
 | Core Imperialis | Required |
 | Combat Extended | Optional |
+| Odyssey | Optional |
+| Save Our Ship 2 | Optional |
 
 Angels of Death is not required. When both are active, nothing is shared or replaced: every
 definition here has its own name, starting with `GW_IW_`.

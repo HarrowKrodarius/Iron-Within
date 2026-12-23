@@ -34,9 +34,8 @@
 				<li>Spacer</li>
 			</tags>
 		</apparel>
-		<equippedStatOffsets>
-			<VacuumResistance MayRequire="ludeon.rimworld.odyssey">0.2</VacuumResistance>
-		</equippedStatOffsets>
+		<!-- filled by the Combat Extended and Odyssey patches -->
+		<equippedStatOffsets></equippedStatOffsets>
 		<comps>
 			<li Class="GW4KArmor.CompProperties_TriColorMask">
 				<palettePresets>GW_IW_ArmorPalettes</palettePresets>

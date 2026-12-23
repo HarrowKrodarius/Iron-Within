@@ -26,10 +26,6 @@
 		<uiIconScale>1.0</uiIconScale>
 		<equippedStatOffsets>
 			<ToxicEnvironmentResistance>0.50</ToxicEnvironmentResistance>
-			<VacuumResistance MayRequire="ludeon.rimworld.odyssey">0.3</VacuumResistance>
-			<HypoxiaResistance MayRequire="kentington.saveourship2">0.25</HypoxiaResistance>
-			<DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance>
-			<VacuumSpeedMultiplier MayRequire="kentington.saveourship2">2</VacuumSpeedMultiplier>
 		</equippedStatOffsets>
 		<tradeTags>
 			<li>GW_IW_Armor</li>
@@ -54,11 +50,6 @@
 				<li>Soldier</li>
 			</defaultOutfitTags>
 		</apparel>
-		<comps>
-			<li MayRequire="kentington.saveourship2">
-				<compClass>SaveOurShip2.CompEVA</compClass>
-			</li>
-		</comps>
 	</ThingDef>
 
 	<!-- ===== Mark IV Maximus ===== -->
