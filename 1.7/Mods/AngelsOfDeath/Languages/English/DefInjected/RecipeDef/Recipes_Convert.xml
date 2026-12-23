@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	With Angels of Death active the armour is converted from a loyalist piece, so the bills say "convert" instead of "make".
+	Loaded only with Angels of Death (LoadFolders: IfModActive HappyPurging.AgeofDarkness).
+-->
+<LanguageData>
+
+	<Make_GW_IW_MaximusArmor.label>convert into Iron Warriors Maximus armor</Make_GW_IW_MaximusArmor.label>
+	<Make_GW_IW_MaximusArmor.jobString>Converting into Iron Warriors Maximus armor.</Make_GW_IW_MaximusArmor.jobString>
+
+	<Make_GW_IW_CorvusArmor.label>convert into Iron Warriors Corvus armor</Make_GW_IW_CorvusArmor.label>
+	<Make_GW_IW_CorvusArmor.jobString>Converting into Iron Warriors Corvus armor.</Make_GW_IW_CorvusArmor.jobString>
+
+	<Make_GW_IW_AquilaArmor.label>convert into Iron Warriors Mark VII armor</Make_GW_IW_AquilaArmor.label>
+	<Make_GW_IW_AquilaArmor.jobString>Converting into Iron Warriors Mark VII armor.</Make_GW_IW_AquilaArmor.jobString>
+
+	<Make_GW_IW_TerminatorArmor.label>convert into Iron Warriors Terminator armor</Make_GW_IW_TerminatorArmor.label>
+	<Make_GW_IW_TerminatorArmor.jobString>Converting into Iron Warriors Terminator armor.</Make_GW_IW_TerminatorArmor.jobString>
+
+	<Make_GW_IW_MaximusHelmet.label>convert into Iron Warriors Maximus helmet</Make_GW_IW_MaximusHelmet.label>
+	<Make_GW_IW_MaximusHelmet.jobString>Converting into Iron Warriors Maximus helmet.</Make_GW_IW_MaximusHelmet.jobString>
+
+	<Make_GW_IW_MaximusHelmet_Skull.label>convert into Iron Warriors Maximus helmet (skull)</Make_GW_IW_MaximusHelmet_Skull.label>
+	<Make_GW_IW_MaximusHelmet_Skull.jobString>Converting into Iron Warriors Maximus helmet (skull).</Make_GW_IW_MaximusHelmet_Skull.jobString>
+
+	<Make_GW_IW_MaximusHelmet_Studded.label>convert into Iron Warriors Maximus helmet (studded)</Make_GW_IW_MaximusHelmet_Studded.label>
+	<Make_GW_IW_MaximusHelmet_Studded.jobString>Converting into Iron Warriors Maximus helmet (studded).</Make_GW_IW_MaximusHelmet_Studded.jobString>
+
+	<Make_GW_IW_CorvusHelmet.label>convert into Iron Warriors Corvus helmet</Make_GW_IW_CorvusHelmet.label>
+	<Make_GW_IW_CorvusHelmet.jobString>Converting into Iron Warriors Corvus helmet.</Make_GW_IW_CorvusHelmet.jobString>
+
+	<Make_GW_IW_CorvusHelmet_Skull.label>convert into Iron Warriors Corvus helmet (skull)</Make_GW_IW_CorvusHelmet_Skull.label>
+	<Make_GW_IW_CorvusHelmet_Skull.jobString>Converting into Iron Warriors Corvus helmet (skull).</Make_GW_IW_CorvusHelmet_Skull.jobString>
+
+	<Make_GW_IW_AquilaHelmet.label>convert into Iron Warriors Mark VII helmet</Make_GW_IW_AquilaHelmet.label>
+	<Make_GW_IW_AquilaHelmet.jobString>Converting into Iron Warriors Mark VII helmet.</Make_GW_IW_AquilaHelmet.jobString>
+
+	<Make_GW_IW_AquilaHelmet_Skull.label>convert into Iron Warriors Mark VII helmet (skull)</Make_GW_IW_AquilaHelmet_Skull.label>
+	<Make_GW_IW_AquilaHelmet_Skull.jobString>Converting into Iron Warriors Mark VII helmet (skull).</Make_GW_IW_AquilaHelmet_Skull.jobString>
+
+	<Make_GW_IW_AquilaHelmet_Studded.label>convert into Iron Warriors Mark VII helmet (studded)</Make_GW_IW_AquilaHelmet_Studded.label>
+	<Make_GW_IW_AquilaHelmet_Studded.jobString>Converting into Iron Warriors Mark VII helmet (studded).</Make_GW_IW_AquilaHelmet_Studded.jobString>
+
+	<Make_GW_IW_TerminatorHelmet.label>convert into Iron Warriors Terminator helmet</Make_GW_IW_TerminatorHelmet.label>
+	<Make_GW_IW_TerminatorHelmet.jobString>Converting into Iron Warriors Terminator helmet.</Make_GW_IW_TerminatorHelmet.jobString>
+
+	<Make_GW_IW_TerminatorHelmet_Lensed.label>convert into Iron Warriors Terminator helmet (lenses)</Make_GW_IW_TerminatorHelmet_Lensed.label>
+	<Make_GW_IW_TerminatorHelmet_Lensed.jobString>Converting into Iron Warriors Terminator helmet (lenses).</Make_GW_IW_TerminatorHelmet_Lensed.jobString>
+
+	<Make_GW_IW_MaximusShoulderPads.label>convert into Iron Warriors Maximus shoulder pads</Make_GW_IW_MaximusShoulderPads.label>
+	<Make_GW_IW_MaximusShoulderPads.jobString>Converting into Iron Warriors Maximus shoulder pads.</Make_GW_IW_MaximusShoulderPads.jobString>
+
+	<Make_GW_IW_MaximusShoulderPads_Studded.label>convert into Iron Warriors Maximus shoulder pads (studded)</Make_GW_IW_MaximusShoulderPads_Studded.label>
+	<Make_GW_IW_MaximusShoulderPads_Studded.jobString>Converting into Iron Warriors Maximus shoulder pads (studded).</Make_GW_IW_MaximusShoulderPads_Studded.jobString>
+
+	<Make_GW_IW_CorvusShoulderPads.label>convert into Iron Warriors Corvus shoulder pads</Make_GW_IW_CorvusShoulderPads.label>
+	<Make_GW_IW_CorvusShoulderPads.jobString>Converting into Iron Warriors Corvus shoulder pads.</Make_GW_IW_CorvusShoulderPads.jobString>
+
+	<Make_GW_IW_CorvusShoulderPads_Studded.label>convert into Iron Warriors Corvus shoulder pads (studded)</Make_GW_IW_CorvusShoulderPads_Studded.label>
+	<Make_GW_IW_CorvusShoulderPads_Studded.jobString>Converting into Iron Warriors Corvus shoulder pads (studded).</Make_GW_IW_CorvusShoulderPads_Studded.jobString>
+
+	<Make_GW_IW_AquilaShoulderPads.label>convert into Iron Warriors Mark VII shoulder pads</Make_GW_IW_AquilaShoulderPads.label>
+	<Make_GW_IW_AquilaShoulderPads.jobString>Converting into Iron Warriors Mark VII shoulder pads.</Make_GW_IW_AquilaShoulderPads.jobString>
+
+	<Make_GW_IW_AquilaShoulderPads_Studded.label>convert into Iron Warriors Mark VII shoulder pads (studded)</Make_GW_IW_AquilaShoulderPads_Studded.label>
+	<Make_GW_IW_AquilaShoulderPads_Studded.jobString>Converting into Iron Warriors Mark VII shoulder pads (studded).</Make_GW_IW_AquilaShoulderPads_Studded.jobString>
+
+	<Make_GW_IW_TerminatorShoulderPads.label>convert into Iron Warriors Terminator shoulder pads</Make_GW_IW_TerminatorShoulderPads.label>
+	<Make_GW_IW_TerminatorShoulderPads.jobString>Converting into Iron Warriors Terminator shoulder pads.</Make_GW_IW_TerminatorShoulderPads.jobString>
+
+	<Make_GW_IW_MaximusBackpack.label>convert into Iron Warriors Maximus backpack</Make_GW_IW_MaximusBackpack.label>
+	<Make_GW_IW_MaximusBackpack.jobString>Converting into Iron Warriors Maximus backpack.</Make_GW_IW_MaximusBackpack.jobString>
+
+	<Make_GW_IW_CorvusBackpack.label>convert into Iron Warriors Corvus backpack</Make_GW_IW_CorvusBackpack.label>
+	<Make_GW_IW_CorvusBackpack.jobString>Converting into Iron Warriors Corvus backpack.</Make_GW_IW_CorvusBackpack.jobString>
+
+	<Make_GW_IW_AquilaBackpack.label>convert into Iron Warriors Mark VII backpack</Make_GW_IW_AquilaBackpack.label>
+	<Make_GW_IW_AquilaBackpack.jobString>Converting into Iron Warriors Mark VII backpack.</Make_GW_IW_AquilaBackpack.jobString>
+
+	<Make_GW_IW_JumpPack.label>convert into Iron Warriors jump pack</Make_GW_IW_JumpPack.label>
+	<Make_GW_IW_JumpPack.jobString>Converting into Iron Warriors jump pack.</Make_GW_IW_JumpPack.jobString>
+
+</LanguageData>

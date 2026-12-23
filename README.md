@@ -31,7 +31,6 @@ GrimWorld Unofficial.
 | Combat Extended | Optional |
 | Ideology | Optional |
 | Biotech | Optional |
-| Mankind's Finest | Optional |
 | Odyssey | Optional |
 | Save Our Ship 2 | Optional |
 
