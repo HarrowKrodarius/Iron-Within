@@ -1,0 +1,62 @@
+# GrimWorld 40,000 - Iron Within [Unofficial]
+
+The Iron Warriors as a hostile Chaos Space Marine faction for RimWorld 1.7, part of
+GrimWorld Unofficial.
+
+![RimWorld](https://img.shields.io/badge/RimWorld-1.7-orange)
+![Status](https://img.shields.io/badge/Status-In_Development-yellow)
+![License](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey)
+
+> **In development.** The repository holds the artwork only. There is nothing to play yet.
+
+## Planned first version
+
+- Armour sets: Mark IV Maximus, Mark VI Corvus, Mark VII Aquila and Terminator, with
+  helmets, shoulder pads and backpacks, plus the fibrovest and the assault jump pack.
+- 17 weapons, some with black casings and hazard stripes.
+- A hostile Iron Warriors faction that raids the colony.
+- Combat Extended support, in `1.7/Mods/CombatExtended`.
+
+## Requirements
+
+| Dependency | Requirement |
+| --- | --- |
+| RimWorld 1.7 | Required |
+| Vanilla Expanded Framework | Required |
+| GrimWorld Framework | Required |
+| Core Imperialis | Required |
+| Combat Extended | Optional |
+
+Angels of Death is not required.
+
+Package ID: `Grimworld.IronWithin`
+
+## Artwork
+
+Textures are in `Common/Textures/Things/IronWithin`. Each armour piece has grey pictures and
+colour masks for GrimWorld Framework's three-colour shader. Red in a mask takes the first
+colour, green the second and blue the third; black stays as painted.
+
+| Pieces | Colour 1 | Colour 2 | Colour 3 |
+| --- | --- | --- | --- |
+| Armour, helmets, jump pack | Iron (118, 123, 130) | Gold (205, 155, 60) | Red (200, 30, 30) |
+| Shoulder pads | Iron (118, 123, 130) | Black (44, 44, 48) | Hazard yellow (228, 172, 44) |
+
+For shoulder pads, `mask1` has one hazard pad and `mask2` has two black pads.
+The hazard pad is on the right shoulder of power armour and the left shoulder of Terminators.
+The weapon pictures have fixed colours and no masks.
+
+## Credits and license
+
+The armour and weapon artwork is adapted from Angels of Death by the Original GrimWorld Team
+and is used under CC BY-NC-SA 4.0. See [NOTICE.md](NOTICE.md) and [LICENSE](LICENSE).
+
+AI-assisted tools are used during development. The recolouring, the masks and the removal of
+Imperial symbols were made with an AI-assisted script from the original team's artwork; no
+artwork was generated. The maintainer reviews all changes.
+
+This is a non-commercial, unofficial community project. It is not affiliated with or endorsed
+by the Original GrimWorld Team, Ludeon Studios or Games Workshop.
+
+- [Development Board](https://github.com/users/HarrowKrodarius/projects/2)
+- [Discord](https://discord.gg/us55kPb4YE)

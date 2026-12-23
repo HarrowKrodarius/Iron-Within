@@ -1,0 +1,15 @@
+# Maintained text files use UTF-8/LF.
+*.md text eol=lf
+*.xml text eol=lf
+/LICENSE text eol=lf
+/.gitattributes text eol=lf
+/.gitignore text eol=lf
+
+# Binary assets are never transformed.
+*.dll binary
+*.pdb binary
+*.png binary
+*.dds binary
+*.psd binary
+*.ogg binary
+*.wav binary
