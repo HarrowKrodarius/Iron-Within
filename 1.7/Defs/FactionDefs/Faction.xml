@@ -24,13 +24,14 @@
 	<FactionDef ParentName="FactionBase">
 		<defName>GW_IW_IronWarriors</defName>
 		<label>Iron Warriors</label>
-		<description>A grand company of the Iron Warriors, the traitor Legion that breaks fortresses. They are Chaos Space Marines in dark iron and hazard stripes, and they take a position apart stone by stone before they send in the Terminators.\n\nThey do not negotiate and they do not trade.</description>
+		<description>A grand company of the Iron Warriors, the traitor Legion that breaks fortresses. They are Chaos Space Marines in dark iron and hazard stripes, and they take a position apart stone by stone before they send in the Terminators.\n\nThey treat everyone on this world as an enemy. Whoever has turned from the Emperor may still earn their respect, and they pay in iron.</description>
 		<configurationListOrderPriority>997</configurationListOrderPriority>
 		<leaderTitle>warsmith</leaderTitle>
 		<fixedLeaderKinds>
 			<li>GW_IW_Warsmith</li>
 		</fixedLeaderKinds>
-		<permanentEnemy>true</permanentEnemy>
+		<!-- Enemy at the start, but goodwill can rise -->
+		<naturalEnemy>true</naturalEnemy>
 		<techLevel>Ultra</techLevel>
 		<fixedName>The Iron Warriors</fixedName>
 		<factionIconPath>UI/Icons/GW_IW_IronWarriors</factionIconPath>
@@ -42,6 +43,9 @@
 		<autoFlee>false</autoFlee>
 		<pawnSingular>Iron Warrior</pawnSingular>
 		<pawnsPlural>Iron Warriors</pawnsPlural>
+		<baseTraderKinds>
+			<li>GW_IW_Trader</li>
+		</baseTraderKinds>
 		<raidLootMaker>GW_IW_RaidLootMaker</raidLootMaker>
 		<allowedCultures>
 			<li>Astropolitan</li>
@@ -124,6 +128,15 @@
 					<GW_IW_TerminatorRanged>10</GW_IW_TerminatorRanged>
 					<GW_IW_TerminatorMelee>7</GW_IW_TerminatorMelee>
 					<GW_IW_Warsmith>1</GW_IW_Warsmith>
+				</options>
+			</li>
+			<!-- Peaceful visits, once they are no longer an enemy -->
+			<li>
+				<kindDef>Peaceful</kindDef>
+				<options>
+					<GW_IW_LegionaryMaximus>1</GW_IW_LegionaryMaximus>
+					<GW_IW_LegionaryCorvus>1</GW_IW_LegionaryCorvus>
+					<GW_IW_LegionaryAquila>1</GW_IW_LegionaryAquila>
 				</options>
 			</li>
 			<!-- Base defence -->

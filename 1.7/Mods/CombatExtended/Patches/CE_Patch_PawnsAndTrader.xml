@@ -43,10 +43,10 @@
 		</value>
 	</Operation>
 
-	<!-- Arms dealer: 40,000 ammunition -->
+	<!-- Arms dealer and settlements: 40,000 ammunition -->
 
 	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/TraderKindDef[defName="GW_IW_Orbital_ArmsDealer"]/stockGenerators</xpath>
+		<xpath>Defs/TraderKindDef[defName="GW_IW_Orbital_ArmsDealer" or defName="GW_IW_Trader"]/stockGenerators</xpath>
 		<value>
 			<li Class="StockGenerator_Tag">
 				<tradeTag>CE_40K_MediumAmmo</tradeTag>
@@ -63,7 +63,7 @@
 	</Operation>
 
 	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/TraderKindDef[defName="GW_IW_Orbital_ArmsDealer"]/stockGenerators</xpath>
+		<xpath>Defs/TraderKindDef[defName="GW_IW_Orbital_ArmsDealer" or defName="GW_IW_Trader"]/stockGenerators</xpath>
 		<value>
 			<li Class="StockGenerator_Tag">
 				<tradeTag>CE_40K_HeavyAmmo</tradeTag>
