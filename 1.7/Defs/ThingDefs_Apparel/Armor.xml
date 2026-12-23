@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Adapted from GrimWorld 40,000 - Angels of Death by the Original GrimWorld Team (CC BY-NC-SA 4.0).
+	Power armour and Terminator armour. The Terminator armour includes its backpack.
+-->
+<Defs>
+
+	<ThingDef Abstract="true" Name="GW_IW_ArmorBase" ParentName="ArmorMachineableBase">
+		<techLevel>Spacer</techLevel>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+			<skillRequirements>
+				<Crafting>15</Crafting>
+			</skillRequirements>
+			<recipeUsers Inherit="false">
+				<li>GW_IW_ArmorBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>1</drawSize>
+		</graphicData>
+		<thingCategories Inherit="False">
+			<li>GW_IW_Apparel</li>
+		</thingCategories>
+		<uiIconScale>1.0</uiIconScale>
+		<tradeTags>
+			<li>GW_IW_Armor</li>
+		</tradeTags>
+		<equippedStatOffsets>
+			<ToxicEnvironmentResistance>0.50</ToxicEnvironmentResistance>
+			<VacuumResistance MayRequire="ludeon.rimworld.odyssey">0.6</VacuumResistance>
+			<HypoxiaResistance MayRequire="kentington.saveourship2">0.75</HypoxiaResistance>
+			<DecompressionResistance MayRequire="kentington.saveourship2">0.75</DecompressionResistance>
+			<VacuumSpeedMultiplier MayRequire="kentington.saveourship2">4</VacuumSpeedMultiplier>
+		</equippedStatOffsets>
+		<apparel>
+			<drawData>
+				<dataNorth>
+					<layer>74</layer>
+				</dataNorth>
+				<dataWest>
+					<offset>(0.0, 0.0, -0.1)</offset>
+				</dataWest>
+				<dataEast>
+					<offset>(0.0, 0.0, -0.1)</offset>
+				</dataEast>
+			</drawData>
+			<tags>
+				<li>Spacer</li>
+				<li>EVA</li>
+			</tags>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<countsAsClothingForNudity>true</countsAsClothingForNudity>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<layers>
+				<li>Middle</li>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<palettePresets>GW_IW_ArmorPalettes</palettePresets>
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(200, 30, 30)</colorC>
+				</defaultPalette>
+			</li>
+			<li MayRequire="kentington.saveourship2">
+				<compClass>SaveOurShip2.CompEVA</compClass>
+			</li>
+		</comps>
+		<modExtensions>
+			<li Class="VEF.Apparels.ApparelExtension">
+				<isUnifiedApparel>true</isUnifiedApparel>
+				<hideHead>false</hideHead>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<!-- ===== Mark IV Maximus ===== -->
+
+	<ThingDef ParentName="GW_IW_ArmorBase">
+		<defName>GW_IW_MaximusArmor</defName>
+		<label>Iron Warriors Maximus armor</label>
+		<description>Mark IV power armor, issued to the Legions in the last years of the Great Crusade. The Iron Warriors received it before they turned on the Emperor and have kept it running ever since, plate by plate.\n\nIts surface is bare iron with worn metal trim. The Legion does not polish its armor. It repairs it.</description>
+		<graphicData>
+			<texPath>Things/IronWithin/Maximus/Maximus_torso_south</texPath>
+		</graphicData>
+		<recipeMaker>
+			<researchPrerequisite>GW_IW_PowerArmour</researchPrerequisite>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>72000</WorkToMake>
+			<MaxHitPoints>480</MaxHitPoints>
+			<MarketValue>1700</MarketValue>
+			<Mass>9</Mass>
+			<Flammability>0.1</Flammability>
+			<ArmorRating_Sharp>1.1</ArmorRating_Sharp>
+			<ArmorRating_Blunt>.55</ArmorRating_Blunt>
+			<ArmorRating_Heat>.58</ArmorRating_Heat>
+			<Insulation_Cold>34</Insulation_Cold>
+			<Insulation_Heat>12</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<ToxicEnvironmentResistance>0.25</ToxicEnvironmentResistance>
+			<MoveSpeed>-0.2</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentSpacer>3</ComponentSpacer>
+			<Plasteel>160</Plasteel>
+			<HP_Ceramite>120</HP_Ceramite>
+		</costList>
+		<apparel>
+			<wornGraphicPath>Things/IronWithin/Maximus/Maximus_torso</wornGraphicPath>
+			<tags>
+				<li>GW_IW_Maximus</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+
+	<!-- ===== Mark VI Corvus ===== -->
+
+	<ThingDef ParentName="GW_IW_ArmorBase">
+		<defName>GW_IW_CorvusArmor</defName>
+		<label>Iron Warriors Corvus armor</label>
+		<description>Mark VI power armor with a studded, reinforced shoulder and simple field-repairable systems. Large numbers fell into traitor hands during the Horus Heresy.\n\nThe Iron Warriors value it for a plain reason: broken parts can be replaced in a trench, under fire, by the warrior wearing them.</description>
+		<graphicData>
+			<texPath>Things/IronWithin/Corvus/Corvus_torso_south</texPath>
+		</graphicData>
+		<recipeMaker>
+			<researchPrerequisite>GW_IW_PowerArmour</researchPrerequisite>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>72000</WorkToMake>
+			<MaxHitPoints>480</MaxHitPoints>
+			<MarketValue>1700</MarketValue>
+			<Mass>9</Mass>
+			<Flammability>0.1</Flammability>
+			<ArmorRating_Sharp>1.1</ArmorRating_Sharp>
+			<ArmorRating_Blunt>.55</ArmorRating_Blunt>
+			<ArmorRating_Heat>.58</ArmorRating_Heat>
+			<Insulation_Cold>34</Insulation_Cold>
+			<Insulation_Heat>12</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<ToxicEnvironmentResistance>0.25</ToxicEnvironmentResistance>
+			<MoveSpeed>-0.2</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentSpacer>3</ComponentSpacer>
+			<Plasteel>160</Plasteel>
+			<HP_Ceramite>120</HP_Ceramite>
+		</costList>
+		<apparel>
+			<wornGraphicPath>Things/IronWithin/Corvus/Corvus_torso</wornGraphicPath>
+			<tags>
+				<li>GW_IW_Corvus</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+
+	<!-- ===== Mark VII Aquila ===== -->
+
+	<ThingDef ParentName="GW_IW_ArmorBase">
+		<defName>GW_IW_AquilaArmor</defName>
+		<label>Iron Warriors Mark VII armor</label>
+		<description>Mark VII power armor, stripped from loyalist dead and rebuilt in the Legion's workshops. The eagle on the chest has been ground off and the plates returned to bare iron.\n\nIts former owner is not mentioned in the Legion's records. The serial numbers are.</description>
+		<graphicData>
+			<texPath>Things/IronWithin/Aquila/Aquila_torso_south</texPath>
+		</graphicData>
+		<recipeMaker>
+			<researchPrerequisite>GW_IW_PowerArmour</researchPrerequisite>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>72000</WorkToMake>
+			<MaxHitPoints>480</MaxHitPoints>
+			<MarketValue>1700</MarketValue>
+			<Mass>9</Mass>
+			<Flammability>0.1</Flammability>
+			<ArmorRating_Sharp>1.1</ArmorRating_Sharp>
+			<ArmorRating_Blunt>.55</ArmorRating_Blunt>
+			<ArmorRating_Heat>.58</ArmorRating_Heat>
+			<Insulation_Cold>34</Insulation_Cold>
+			<Insulation_Heat>12</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<ToxicEnvironmentResistance>0.25</ToxicEnvironmentResistance>
+			<MoveSpeed>-0.2</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentSpacer>3</ComponentSpacer>
+			<Plasteel>160</Plasteel>
+			<HP_Ceramite>120</HP_Ceramite>
+		</costList>
+		<apparel>
+			<wornGraphicPath>Things/IronWithin/Aquila/Aquila_torso</wornGraphicPath>
+			<tags>
+				<li>GW_IW_Aquila</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+
+	<!-- ===== Terminator ===== -->
+
+	<ThingDef ParentName="GW_IW_ArmorBase">
+		<defName>GW_IW_TerminatorArmor</defName>
+		<label>Iron Warriors Terminator armor</label>
+		<description>Tactical Dreadnought Armor, built to walk through the kind of fire that stops tanks. The Iron Warriors send their Terminators into the breach first, once the guns have opened one.\n\nThe suit is slow and heavy, and it includes its own power pack. Every one of them is older than most worlds' governments.</description>
+		<graphicData>
+			<texPath>Things/IronWithin/Terminator/Terminator_torso_south</texPath>
+		</graphicData>
+		<recipeMaker>
+			<researchPrerequisite>GW_IW_TerminatorArmour</researchPrerequisite>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>85000</WorkToMake>
+			<MaxHitPoints>700</MaxHitPoints>
+			<MarketValue>2700</MarketValue>
+			<Mass>13</Mass>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Sharp>1.25</ArmorRating_Sharp>
+			<ArmorRating_Blunt>.7</ArmorRating_Blunt>
+			<ArmorRating_Heat>.75</ArmorRating_Heat>
+			<Insulation_Cold>40</Insulation_Cold>
+			<Insulation_Heat>14</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<ToxicEnvironmentResistance>0.25</ToxicEnvironmentResistance>
+			<MoveSpeed>-1</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentSpacer>5</ComponentSpacer>
+			<Plasteel>250</Plasteel>
+			<HP_Ceramite>180</HP_Ceramite>
+			<HP_Adamantium>10</HP_Adamantium>
+		</costList>
+		<apparel>
+			<drawData>
+				<dataWest>
+					<layer>70</layer>
+				</dataWest>
+				<dataEast>
+					<layer>70</layer>
+				</dataEast>
+			</drawData>
+			<wornGraphicPath>Things/IronWithin/Terminator/Terminator_torso</wornGraphicPath>
+			<layers>
+				<li>Belt</li>
+				<li>Backpack</li>
+			</layers>
+			<tags>
+				<li>GW_IW_Terminator</li>
+			</tags>
+		</apparel>
+		<modExtensions Inherit="False">
+			<li Class="VEF.Apparels.ApparelExtension">
+				<isUnifiedApparel>true</isUnifiedApparel>
+				<hideHead>false</hideHead>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+</Defs>

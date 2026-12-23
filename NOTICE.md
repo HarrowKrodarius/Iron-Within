@@ -6,11 +6,12 @@ GrimWorld 40,000 - Iron Within [Unofficial], maintained by Harrow Krodarius (202
 
 This is a new module. It is not a continuation of an existing GrimWorld module.
 
-## Adapted artwork
+## Adapted artwork and definitions
 
-The armour, helmet, shoulder pad, backpack, jump pack, fibrovest and weapon pictures come from
+The armour, helmet, shoulder pad, backpack, jump pack, fibrovest, weapon and workbench pictures
+and the definitions (XML) of those items come from
 GrimWorld 40,000 - Angels of Death by the Original GrimWorld Team. Full credit for the
-original artwork belongs to them.
+original artwork and definitions belongs to them.
 
 - Original repository: https://github.com/GrimWorld-40-000/Angels-of-Death
 - Original Workshop page: https://steamcommunity.com/sharedfiles/filedetails/?id=3119816857
@@ -38,6 +39,15 @@ The original module metadata identifies:
 - Six weapon pictures were recoloured. Imperial symbols on the bolter, chainsword, heavy
   bolter, storm bolter and heavy flamer were filled in.
 - Files were renamed. All other pictures are unchanged.
+- The definitions have new names, labels, descriptions, tags, colours and research. The game
+  values are the same as in Angels of Death, apart from a few research and trade settings.
+
+## Combat Extended
+
+The patches in `1.7/Mods/CombatExtended` are adapted from Combat Extended's patch for
+GrimWorld 40,000 - Angels of Death, by the Combat Extended team and contributors
+(https://github.com/CombatExtended-Continued/CombatExtended), used under CC BY-NC-SA 4.0.
+They were rewritten for the names in this module.
 
 ## License
 

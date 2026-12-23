@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Adapted from GrimWorld 40,000 - Angels of Death by the Original GrimWorld Team (CC BY-NC-SA 4.0).
+	mask1 = one hazard pad, mask2 = two black pads; the player chooses in the paint tool.
+-->
+<Defs>
+
+	<ThingDef Abstract="true" Name="GW_IW_ShoulderBase" ParentName="ArmorMachineableBase">
+		<techLevel>Spacer</techLevel>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+			<skillRequirements>
+				<Crafting>15</Crafting>
+			</skillRequirements>
+			<recipeUsers Inherit="false">
+				<li>GW_IW_ArmorBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>1</drawSize>
+		</graphicData>
+		<uiIconScale>1.0</uiIconScale>
+		<thingCategories Inherit="False">
+			<li>GW_IW_Apparel</li>
+		</thingCategories>
+		<tradeTags>
+			<li>GW_IW_Armor</li>
+		</tradeTags>
+		<apparel>
+			<drawData>
+				<defaultData>
+					<layer>75</layer>
+				</defaultData>
+				<scale>1</scale>
+				<childScale>1</childScale>
+			</drawData>
+			<countsAsClothingForNudity>false</countsAsClothingForNudity>
+			<bodyPartGroups>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+			</bodyPartGroups>
+			<layers>
+				<li>GW_Shoulder</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<modExtensions>
+			<li Class="VEF.Apparels.ApparelExtension">
+				<isUnifiedApparel>true</isUnifiedApparel>
+				<hideHead>false</hideHead>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<!-- ===== Mark IV Maximus ===== -->
+
+	<ThingDef Abstract="True" Name="GW_IW_MaximusShoulderPadsBase" ParentName="GW_IW_ShoulderBase">
+		<description>Shoulder pads for Mark IV armor. Black plates in an iron rim, one of them marked with the yellow and black hazard stripes of the Legion.\n\nThe stripes are a warning. Few people get to read them twice.</description>
+		<recipeMaker>
+			<researchPrerequisite>GW_IW_PowerArmour</researchPrerequisite>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>25000</WorkToMake>
+			<MaxHitPoints>260</MaxHitPoints>
+			<Mass>2.0</Mass>
+			<MarketValue>400</MarketValue>
+			<Flammability>0.2</Flammability>
+			<ArmorRating_Sharp>0.35</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.20</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.22</ArmorRating_Heat>
+			<Insulation_Cold>3</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<ToxicEnvironmentResistance>0.25</ToxicEnvironmentResistance>
+			<MoveSpeed>-0.1</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>90</Plasteel>
+			<Steel>150</Steel>
+			<HP_Ceramite>100</HP_Ceramite>
+		</costList>
+		<apparel>
+			<tags>
+				<li>GW_IW_Maximus</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_IW_MaximusShoulderPadsBase">
+		<defName>GW_IW_MaximusShoulderPads</defName>
+		<label>Iron Warriors Maximus shoulder pads</label>
+		<graphicData>
+			<texPath>Things/IronWithin/Maximus/ShoulderPads/Maximus_pads_plain_south</texPath>
+		</graphicData>
+		<apparel>
+			<wornGraphicPath>Things/IronWithin/Maximus/ShoulderPads/Maximus_pads_plain</wornGraphicPath>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<palettePresets>GW_IW_ShoulderPadPalettes</palettePresets>
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(44, 44, 48)</colorB>
+					<colorC>(228, 172, 44)</colorC>
+				</defaultPalette>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_IW_MaximusShoulderPadsBase">
+		<defName>GW_IW_MaximusShoulderPads_Studded</defName>
+		<label>Iron Warriors Maximus shoulder pads (studded)</label>
+		<graphicData>
+			<texPath>Things/IronWithin/Maximus/ShoulderPads/Maximus_pads_studded_south</texPath>
+		</graphicData>
+		<apparel>
+			<wornGraphicPath>Things/IronWithin/Maximus/ShoulderPads/Maximus_pads_studded</wornGraphicPath>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<palettePresets>GW_IW_ShoulderPadPalettes</palettePresets>
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(44, 44, 48)</colorB>
+					<colorC>(228, 172, 44)</colorC>
+				</defaultPalette>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!-- ===== Mark VI Corvus ===== -->
+
+	<ThingDef Abstract="True" Name="GW_IW_CorvusShoulderPadsBase" ParentName="GW_IW_ShoulderBase">
+		<description>Shoulder pads for Mark VI armor, black with an iron rim. The hazard stripes come from the Legion's siege engines and mark a warrior as part of the same machine.</description>
+		<recipeMaker>
+			<researchPrerequisite>GW_IW_PowerArmour</researchPrerequisite>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>25000</WorkToMake>
+			<MaxHitPoints>260</MaxHitPoints>
+			<Mass>2.0</Mass>
+			<MarketValue>400</MarketValue>
+			<Flammability>0.2</Flammability>
+			<ArmorRating_Sharp>0.35</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.20</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.22</ArmorRating_Heat>
+			<Insulation_Cold>3</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<ToxicEnvironmentResistance>0.25</ToxicEnvironmentResistance>
+			<MoveSpeed>-0.1</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>90</Plasteel>
+			<Steel>150</Steel>
+			<HP_Ceramite>100</HP_Ceramite>
+		</costList>
+		<apparel>
+			<tags>
+				<li>GW_IW_Corvus</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_IW_CorvusShoulderPadsBase">
+		<defName>GW_IW_CorvusShoulderPads</defName>
+		<label>Iron Warriors Corvus shoulder pads</label>
+		<graphicData>
+			<texPath>Things/IronWithin/Corvus/ShoulderPads/Corvus_pads_plain_south</texPath>
+		</graphicData>
+		<apparel>
+			<wornGraphicPath>Things/IronWithin/Corvus/ShoulderPads/Corvus_pads_plain</wornGraphicPath>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<palettePresets>GW_IW_ShoulderPadPalettes</palettePresets>
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(44, 44, 48)</colorB>
+					<colorC>(228, 172, 44)</colorC>
+				</defaultPalette>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_IW_CorvusShoulderPadsBase">
+		<defName>GW_IW_CorvusShoulderPads_Studded</defName>
+		<label>Iron Warriors Corvus shoulder pads (studded)</label>
+		<graphicData>
+			<texPath>Things/IronWithin/Corvus/ShoulderPads/Corvus_pads_studded_south</texPath>
+		</graphicData>
+		<apparel>
+			<wornGraphicPath>Things/IronWithin/Corvus/ShoulderPads/Corvus_pads_studded</wornGraphicPath>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<palettePresets>GW_IW_ShoulderPadPalettes</palettePresets>
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(44, 44, 48)</colorB>
+					<colorC>(228, 172, 44)</colorC>
+				</defaultPalette>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!-- ===== Mark VII Aquila ===== -->
+
+	<ThingDef Abstract="True" Name="GW_IW_AquilaShoulderPadsBase" ParentName="GW_IW_ShoulderBase">
+		<description>Shoulder pads for Mark VII armor. The badge of the previous owner's Chapter has been cut away, and the pads were painted black with hazard stripes.</description>
+		<recipeMaker>
+			<researchPrerequisite>GW_IW_PowerArmour</researchPrerequisite>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>25000</WorkToMake>
+			<MaxHitPoints>260</MaxHitPoints>
+			<Mass>2.0</Mass>
+			<MarketValue>400</MarketValue>
+			<Flammability>0.2</Flammability>
+			<ArmorRating_Sharp>0.35</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.20</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.22</ArmorRating_Heat>
+			<Insulation_Cold>3</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<ToxicEnvironmentResistance>0.25</ToxicEnvironmentResistance>
+			<MoveSpeed>-0.1</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>90</Plasteel>
+			<Steel>150</Steel>
+			<HP_Ceramite>100</HP_Ceramite>
+		</costList>
+		<apparel>
+			<tags>
+				<li>GW_IW_Aquila</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_IW_AquilaShoulderPadsBase">
+		<defName>GW_IW_AquilaShoulderPads</defName>
+		<label>Iron Warriors Mark VII shoulder pads</label>
+		<graphicData>
+			<texPath>Things/IronWithin/Aquila/ShoulderPads/Aquila_pads_plain_south</texPath>
+		</graphicData>
+		<apparel>
+			<wornGraphicPath>Things/IronWithin/Aquila/ShoulderPads/Aquila_pads_plain</wornGraphicPath>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<palettePresets>GW_IW_ShoulderPadPalettes</palettePresets>
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(44, 44, 48)</colorB>
+					<colorC>(228, 172, 44)</colorC>
+				</defaultPalette>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_IW_AquilaShoulderPadsBase">
+		<defName>GW_IW_AquilaShoulderPads_Studded</defName>
+		<label>Iron Warriors Mark VII shoulder pads (studded)</label>
+		<graphicData>
+			<texPath>Things/IronWithin/Aquila/ShoulderPads/Aquila_pads_studded_south</texPath>
+		</graphicData>
+		<apparel>
+			<wornGraphicPath>Things/IronWithin/Aquila/ShoulderPads/Aquila_pads_studded</wornGraphicPath>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<palettePresets>GW_IW_ShoulderPadPalettes</palettePresets>
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(44, 44, 48)</colorB>
+					<colorC>(228, 172, 44)</colorC>
+				</defaultPalette>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!-- ===== Terminator ===== -->
+
+	<ThingDef Abstract="True" Name="GW_IW_TerminatorShoulderPadsBase" ParentName="GW_IW_ShoulderBase">
+		<description>Massive shoulder plates for Terminator armor, with an iron rim and the hazard stripes of the Iron Warriors. The honor badge they once carried has been removed.</description>
+		<recipeMaker>
+			<researchPrerequisite>GW_IW_TerminatorArmour</researchPrerequisite>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>35000</WorkToMake>
+			<MaxHitPoints>350</MaxHitPoints>
+			<Mass>2.0</Mass>
+			<MarketValue>550</MarketValue>
+			<Flammability>0.2</Flammability>
+			<ArmorRating_Sharp>0.65</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.50</ArmorRating_Heat>
+			<Insulation_Cold>7</Insulation_Cold>
+			<Insulation_Heat>10</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<ToxicEnvironmentResistance>0.25</ToxicEnvironmentResistance>
+			<MoveSpeed>-0.2</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>170</Plasteel>
+			<Steel>220</Steel>
+			<HP_Ceramite>120</HP_Ceramite>
+			<HP_Adamantium>5</HP_Adamantium>
+		</costList>
+		<apparel>
+			<drawData>
+				<defaultData>
+					<offset>(0.0, 0.0, -0.1)</offset>
+				</defaultData>
+			</drawData>
+			<tags>
+				<li>GW_IW_Terminator</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_IW_TerminatorShoulderPadsBase">
+		<defName>GW_IW_TerminatorShoulderPads</defName>
+		<label>Iron Warriors Terminator shoulder pads</label>
+		<graphicData>
+			<texPath>Things/IronWithin/Terminator/ShoulderPads/Terminator_pads_plain_south</texPath>
+		</graphicData>
+		<apparel>
+			<wornGraphicPath>Things/IronWithin/Terminator/ShoulderPads/Terminator_pads_plain</wornGraphicPath>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<palettePresets>GW_IW_ShoulderPadPalettes</palettePresets>
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(44, 44, 48)</colorB>
+					<colorC>(228, 172, 44)</colorC>
+				</defaultPalette>
+			</li>
+		</comps>
+	</ThingDef>
+
+</Defs>

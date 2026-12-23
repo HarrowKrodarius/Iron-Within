@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Item category for the Iron Warriors armour, below the GrimWorld apparel category of Core Imperialis.
+-->
+<Defs>
+
+	<ThingCategoryDef>
+		<defName>GW_IW_Apparel</defName>
+		<label>Iron Warriors</label>
+		<parent>GW_Apparel</parent>
+	</ThingCategoryDef>
+
+</Defs>

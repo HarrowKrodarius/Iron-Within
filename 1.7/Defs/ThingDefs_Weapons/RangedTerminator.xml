@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Adapted from GrimWorld 40,000 - Angels of Death by the Original GrimWorld Team (CC BY-NC-SA 4.0).
+-->
+<Defs>
+
+	<ThingDef Abstract="true" ParentName="BaseHumanMakeableGun" Name="GW_IW_TerminatorGunBase">
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<recipeMaker>
+			<displayPriority>420</displayPriority>
+		</recipeMaker>
+		<tradeTags>
+			<li>GW_IW_Weapon</li>
+		</tradeTags>
+		<weaponTags>
+			<li>GW_IW_TerminatorRanged</li>
+		</weaponTags>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_IW_TerminatorGunBase">
+		<defName>GW_IW_CombiBolter</defName>
+		<label>Iron Warriors combi-bolter</label>
+		<description>Two boltguns joined into one weapon, the forerunner of the storm bolter. The Traitor Legions still carry it with their Terminator armor.\n\nIt fires long bursts and is light enough for one hand in a Terminator suit.</description>
+		<graphicData>
+			<texPath>Things/IronWithin/Weapons/StormBolter</texPath>
+			<drawSize>1.5</drawSize>
+		</graphicData>
+		<uiIconScale>0.8</uiIconScale>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<thingCategories>
+			<li>GWBolter</li>
+		</thingCategories>
+		<recipeMaker>
+			<recipeUsers Inherit="False">
+				<li>GW_IW_WeaponBench</li>
+			</recipeUsers>
+			<researchPrerequisite>GW_IW_TerminatorArmour</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>15</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>30000</WorkToMake>
+			<Mass>9</Mass>
+			<AccuracyTouch>0.55</AccuracyTouch>
+			<AccuracyShort>0.64</AccuracyShort>
+			<AccuracyMedium>0.55</AccuracyMedium>
+			<AccuracyLong>0.45</AccuracyLong>
+			<RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+			<MarketValue>1800</MarketValue>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.05</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>100</Plasteel>
+			<ComponentSpacer>2</ComponentSpacer>
+			<ComponentIndustrial>1</ComponentIndustrial>
+			<HP_Adamantium>40</HP_Adamantium>
+		</costList>
+		<weaponTags>
+			<li>GW_IW_TerminatorRanged</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<tradeTags>
+			<li>GW_IW_Weapon</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_IW_Bullet_CombiBolter</defaultProjectile>
+				<warmupTime>2</warmupTime>
+				<range>28</range>
+				<ticksBetweenBurstShots>20</ticksBetweenBurstShots>
+				<burstShotCount>6</burstShotCount>
+				<soundCast>GW_Heavy_Bolt_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>10</muzzleFlashScale>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>11</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>11</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseBullet">
+		<defName>GW_IW_Bullet_CombiBolter</defName>
+		<label>bolt</label>
+		<graphicData>
+			<texPath>Things/Projectiles/Bolter_Projectile</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>20</damageAmountBase>
+			<stoppingPower>.9</stoppingPower>
+			<armorPenetrationBase>0.55</armorPenetrationBase>
+			<speed>80</speed>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_IW_TerminatorGunBase">
+		<defName>GW_IW_ReaperAutocannon</defName>
+		<label>Iron Warriors reaper autocannon</label>
+		<description>A double-barrelled autocannon for Terminators, dating from the Great Crusade. The Imperium has replaced it. The Traitor Legions have not.\n\nIt breaks light vehicles and field fortifications from long range.</description>
+		<modExtensions>
+			<li Class="VEF.Things.ThingDefExtension">
+				<weaponDraftedDrawOffsets>
+					<north>
+						<angleOffset>-60</angleOffset>
+					</north>
+					<east>
+						<angleOffset>-60</angleOffset>
+					</east>
+					<south>
+						<angleOffset>-60</angleOffset>
+					</south>
+					<west>
+						<angleOffset>-60</angleOffset>
+					</west>
+				</weaponDraftedDrawOffsets>
+			</li>
+		</modExtensions>
+		<graphicData>
+			<texPath>Things/IronWithin/Weapons/ReaperAutocannon</texPath>
+			<drawSize>1.5</drawSize>
+		</graphicData>
+		<uiIconScale>0.8</uiIconScale>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<recipeMaker>
+			<recipeUsers Inherit="False">
+				<li>GW_IW_WeaponBench</li>
+			</recipeUsers>
+			<researchPrerequisite>GW_IW_TerminatorArmour</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>15</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>30000</WorkToMake>
+			<Mass>22</Mass>
+			<AccuracyTouch>0.35</AccuracyTouch>
+			<AccuracyShort>0.70</AccuracyShort>
+			<AccuracyMedium>0.60</AccuracyMedium>
+			<AccuracyLong>0.55</AccuracyLong>
+			<RangedWeapon_Cooldown>4.0</RangedWeapon_Cooldown>
+			<MarketValue>2000</MarketValue>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.30</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>90</Plasteel>
+			<ComponentSpacer>4</ComponentSpacer>
+			<ComponentIndustrial>1</ComponentIndustrial>
+			<HP_Adamantium>25</HP_Adamantium>
+		</costList>
+		<weaponTags>
+			<li>GW_IW_TerminatorRanged</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<tradeTags>
+			<li>GW_IW_Weapon</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_IW_Bullet_ReaperAutocannon</defaultProjectile>
+				<warmupTime>4.5</warmupTime>
+				<range>35.5</range>
+				<ticksBetweenBurstShots>16</ticksBetweenBurstShots>
+				<burstShotCount>4</burstShotCount>
+				<soundCast>Shot_Autocannon</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>10</muzzleFlashScale>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>11</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseBullet">
+		<defName>GW_IW_Bullet_ReaperAutocannon</defName>
+		<label>autocannon round</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.2</drawSize>
+		</graphicData>
+		<projectile>
+			<damageDef>Bomb</damageDef>
+			<damageAmountBase>35</damageAmountBase>
+			<stoppingPower>2</stoppingPower>
+			<armorPenetrationBase>0.4</armorPenetrationBase>
+			<speed>75</speed>
+		</projectile>
+	</ThingDef>
+
+</Defs>

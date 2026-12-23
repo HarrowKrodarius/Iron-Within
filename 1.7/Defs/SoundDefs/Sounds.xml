@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Adapted from GrimWorld 40,000 - Angels of Death by the Original GrimWorld Team (CC BY-NC-SA 4.0).
+	The sound files themselves are in Core Imperialis.
+-->
+<Defs>
+
+	<SoundDef>
+		<defName>GW_IW_FlamerSound</defName>
+		<context>MapOnly</context>
+		<eventNames/>
+		<maxSimultaneous>10</maxSimultaneous>
+		<subSounds>
+			<li>
+				<grains>
+					<li Class="AudioGrain_Folder">
+						<clipFolderPath>Weapons/Flamer</clipFolderPath>
+					</li>
+				</grains>
+				<volumeRange>50~50</volumeRange>
+			</li>
+		</subSounds>
+	</SoundDef>
+
+	<SoundDef>
+		<defName>GW_IW_JumpSound</defName>
+		<context>MapOnly</context>
+		<eventNames/>
+		<maxSimultaneous>10</maxSimultaneous>
+		<subSounds>
+			<li>
+				<grains>
+					<li Class="AudioGrain_Clip">
+						<clipPath>SuperJump</clipPath>
+					</li>
+				</grains>
+				<volumeRange>25~30</volumeRange>
+			</li>
+		</subSounds>
+	</SoundDef>
+
+</Defs>

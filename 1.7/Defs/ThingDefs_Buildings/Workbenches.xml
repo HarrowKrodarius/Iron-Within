@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Adapted from GrimWorld 40,000 - Angels of Death by the Original GrimWorld Team (CC BY-NC-SA 4.0).
+-->
+<Defs>
+
+	<ThingDef ParentName="GrimworldFabricationBenchBase">
+		<defName>GW_IW_WeaponBench</defName>
+		<label>Iron Warriors weapon workbench</label>
+		<description>A workbench for Space Marine weapons, seized from an Imperial forge. The eagles were left on the crates. Nobody had time to remove them.\n\nThe weapons made here are too heavy for most people to handle without power armor.</description>
+		<designationCategory>Production</designationCategory>
+		<costList>
+			<Steel>100</Steel>
+			<Plasteel>50</Plasteel>
+			<ComponentIndustrial>6</ComponentIndustrial>
+			<ComponentSpacer>1</ComponentSpacer>
+			<HP_Ceramite>15</HP_Ceramite>
+		</costList>
+		<recipes>
+			<li>GW_Make_ComponentRelic</li>
+		</recipes>
+		<graphicData>
+			<texPath>Things/IronWithin/Benches/WeaponBench</texPath>
+		</graphicData>
+		<researchPrerequisites>
+			<li>GW_IW_LegionForge</li>
+		</researchPrerequisites>
+	</ThingDef>
+
+	<ThingDef ParentName="GrimworldFabricationBenchBase">
+		<defName>GW_IW_ArmorBench</defName>
+		<label>Iron Warriors armor workbench</label>
+		<description>A workbench for power armor, seized from an Imperial forge along with its tools. It shapes ceramite plates and fits the artificial muscles below them.</description>
+		<designationCategory>Production</designationCategory>
+		<costList>
+			<Steel>100</Steel>
+			<Plasteel>50</Plasteel>
+			<ComponentIndustrial>6</ComponentIndustrial>
+			<ComponentSpacer>1</ComponentSpacer>
+			<HP_Ceramite>15</HP_Ceramite>
+		</costList>
+		<recipes>
+			<li>GW_Make_ComponentRelic</li>
+		</recipes>
+		<graphicData>
+			<texPath>Things/IronWithin/Benches/ArmorBench</texPath>
+		</graphicData>
+		<researchPrerequisites>
+			<li>GW_IW_LegionForge</li>
+		</researchPrerequisites>
+	</ThingDef>
+
+	<WorkGiverDef ParentName="GWFabricationWorkGiverBase">
+		<defName>GW_IW_DoBillsWorkbenches</defName>
+		<label>work at Iron Warriors workbenches</label>
+		<fixedBillGiverDefs>
+			<li>GW_IW_WeaponBench</li>
+			<li>GW_IW_ArmorBench</li>
+		</fixedBillGiverDefs>
+	</WorkGiverDef>
+
+</Defs>

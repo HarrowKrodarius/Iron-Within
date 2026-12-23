@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Adapted from GrimWorld 40,000 - Angels of Death by the Original GrimWorld Team (CC BY-NC-SA 4.0).
+	In a tab of its own, so nothing overlaps with Core Imperialis or Angels of Death.
+	Weapon research (bolters, plasma, melta, flamers, melee) comes from Core Imperialis.
+-->
+<Defs>
+
+	<ResearchTabDef>
+		<defName>GW_IW_Research</defName>
+		<label>Iron Within</label>
+		<generalTitle>Iron Within</generalTitle>
+		<generalDescription>The arms and armour of the Iron Warriors. Most of these projects need STC fragments, studied at a cogitator.</generalDescription>
+	</ResearchTabDef>
+
+	<ResearchProjectDef Abstract="True" Name="GW_IW_TechBase">
+		<techLevel>Ultra</techLevel>
+		<tab>GW_IW_Research</tab>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="GW_IW_TechBase">
+		<defName>GW_IW_LegionForge</defName>
+		<label>Legion forge</label>
+		<description>Learn how the Iron Warriors make and maintain their arms. Allows the construction of their workbenches and the production of the fibrovest.</description>
+		<baseCost>4000</baseCost>
+		<prerequisites>
+			<li>AdvancedFabrication</li>
+		</prerequisites>
+		<researchViewX>0.00</researchViewX>
+		<researchViewY>0.70</researchViewY>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="GW_IW_TechBase">
+		<defName>GW_IW_JumpPacks</defName>
+		<label>Iron Warriors jump packs</label>
+		<description>Build the thrusters that carry an armored warrior over a wall and into the defenders.</description>
+		<baseCost>4000</baseCost>
+		<prerequisites>
+			<li>GW_IW_LegionForge</li>
+		</prerequisites>
+		<researchViewX>1.00</researchViewX>
+		<researchViewY>0.00</researchViewY>
+		<modExtensions>
+			<li Class="GW_Frame.DefModExtension_ExtraPrerequisiteActions">
+				<StudyLocation>GW_Cogitator</StudyLocation>
+				<ItemStudyRequirements>
+					<li Class="GW_Frame.StudyRequirement">
+						<StudyObject>GW_STC_Fragment</StudyObject>
+						<NumberRequired>2</NumberRequired>
+					</li>
+				</ItemStudyRequirements>
+			</li>
+		</modExtensions>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="GW_IW_TechBase">
+		<defName>GW_IW_PowerArmour</defName>
+		<label>Iron Warriors power armor</label>
+		<description>Produce and repair the power armor of the Iron Warriors: Mark IV, Mark VI and rebuilt Mark VII suits.</description>
+		<baseCost>8000</baseCost>
+		<prerequisites>
+			<li>GW_IW_LegionForge</li>
+		</prerequisites>
+		<researchViewX>1.00</researchViewX>
+		<researchViewY>0.70</researchViewY>
+		<modExtensions>
+			<li Class="GW_Frame.DefModExtension_ExtraPrerequisiteActions">
+				<StudyLocation>GW_Cogitator</StudyLocation>
+				<ItemStudyRequirements>
+					<li Class="GW_Frame.StudyRequirement">
+						<StudyObject>GW_STC_Fragment</StudyObject>
+						<NumberRequired>3</NumberRequired>
+					</li>
+				</ItemStudyRequirements>
+			</li>
+		</modExtensions>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="GW_IW_TechBase">
+		<defName>GW_IW_TerminatorArmour</defName>
+		<label>Iron Warriors Terminator armor</label>
+		<description>Rebuild Tactical Dreadnought Armor, the heaviest personal armor of the Legions, and the weapons made for it.</description>
+		<baseCost>7800</baseCost>
+		<prerequisites>
+			<li>GW_IW_PowerArmour</li>
+		</prerequisites>
+		<researchViewX>2.00</researchViewX>
+		<researchViewY>0.70</researchViewY>
+		<modExtensions>
+			<li Class="GW_Frame.DefModExtension_ExtraPrerequisiteActions">
+				<StudyLocation>GW_Cogitator</StudyLocation>
+				<ItemStudyRequirements>
+					<li Class="GW_Frame.StudyRequirement">
+						<StudyObject>GW_STC_Fragment</StudyObject>
+						<NumberRequired>5</NumberRequired>
+					</li>
+				</ItemStudyRequirements>
+			</li>
+		</modExtensions>
+	</ResearchProjectDef>
+
+</Defs>

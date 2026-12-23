@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Paint tool presets.
+	Armour, helmets, backpacks and jump pack: A = iron plates, B = trim, C = details.
+	Shoulder pads: A = rim, B = black pad, C = hazard stripes.
+-->
+<Defs>
+
+	<GW4KArmor.PaletteDef>
+		<defName>GW_IW_ArmorPalettes</defName>
+		<palettes>
+			<li>
+				<name>Iron Warriors</name>
+				<colorA>(118, 123, 130)</colorA>
+				<colorB>(205, 155, 60)</colorB>
+				<colorC>(200, 30, 30)</colorC>
+			</li>
+			<li>
+				<name>Iron Warriors (dark iron)</name>
+				<colorA>(78, 82, 88)</colorA>
+				<colorB>(205, 155, 60)</colorB>
+				<colorC>(200, 30, 30)</colorC>
+			</li>
+			<li>
+				<name>Iron Warriors (brass trim)</name>
+				<colorA>(118, 123, 130)</colorA>
+				<colorB>(168, 118, 58)</colorB>
+				<colorC>(200, 30, 30)</colorC>
+			</li>
+		</palettes>
+	</GW4KArmor.PaletteDef>
+
+	<GW4KArmor.PaletteDef>
+		<defName>GW_IW_ShoulderPadPalettes</defName>
+		<palettes>
+			<li>
+				<name>Iron Warriors</name>
+				<colorA>(118, 123, 130)</colorA>
+				<colorB>(44, 44, 48)</colorB>
+				<colorC>(228, 172, 44)</colorC>
+			</li>
+			<li>
+				<name>Iron Warriors (gold trim)</name>
+				<colorA>(205, 155, 60)</colorA>
+				<colorB>(44, 44, 48)</colorB>
+				<colorC>(228, 172, 44)</colorC>
+			</li>
+			<li>
+				<name>Iron Warriors (dark iron)</name>
+				<colorA>(78, 82, 88)</colorA>
+				<colorB>(44, 44, 48)</colorB>
+				<colorC>(228, 172, 44)</colorC>
+			</li>
+		</palettes>
+	</GW4KArmor.PaletteDef>
+
+</Defs>

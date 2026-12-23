@@ -7,15 +7,17 @@ GrimWorld Unofficial.
 ![Status](https://img.shields.io/badge/Status-In_Development-yellow)
 ![License](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey)
 
-> **In development.** The repository holds the artwork only. There is nothing to play yet.
+> **In development.** The armour, weapons, workbenches and research are defined but not tested
+> in game yet. The hostile faction is still to come.
 
 ## Planned first version
 
 - Armour sets: Mark IV Maximus, Mark VI Corvus, Mark VII Aquila and Terminator, with
   helmets, shoulder pads and backpacks, plus the fibrovest and the assault jump pack.
 - 17 weapons, some with black casings and hazard stripes.
-- A hostile Iron Warriors faction that raids the colony.
+- Two workbenches and four research projects, in a research tab of their own.
 - Combat Extended support, in `1.7/Mods/CombatExtended`.
+- A hostile Iron Warriors faction that raids the colony (not made yet).
 
 ## Requirements
 
@@ -27,7 +29,8 @@ GrimWorld Unofficial.
 | Core Imperialis | Required |
 | Combat Extended | Optional |
 
-Angels of Death is not required.
+Angels of Death is not required. When both are active, nothing is shared or replaced: every
+definition here has its own name, starting with `GW_IW_`.
 
 Package ID: `Grimworld.IronWithin`
 
@@ -48,8 +51,9 @@ The weapon pictures have fixed colours and no masks.
 
 ## Credits and license
 
-The armour and weapon artwork is adapted from Angels of Death by the Original GrimWorld Team
-and is used under CC BY-NC-SA 4.0. See [NOTICE.md](NOTICE.md) and [LICENSE](LICENSE).
+The artwork and the armour, weapon and workbench definitions are adapted from Angels of Death by the Original GrimWorld Team
+and are used under CC BY-NC-SA 4.0. The Combat Extended values follow Combat Extended's own
+patch for Angels of Death. See [NOTICE.md](NOTICE.md) and [LICENSE](LICENSE).
 
 AI-assisted tools are used during development. The recolouring, the masks and the removal of
 Imperial symbols were made with an AI-assisted script from the original team's artwork; no

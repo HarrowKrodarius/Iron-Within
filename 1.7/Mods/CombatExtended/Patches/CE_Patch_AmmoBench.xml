@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Combat Extended: makes the Warhammer 40,000 ammunition craftable at the Iron Warriors weapon workbench.
+	Loaded only with Combat Extended active.
+-->
+<Patch>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/CombatExtended.AmmoInjectorOptions[defName="ammoInjectorOptions"]/benchesByTag/CE_AmmoCrafting_40k</xpath>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/CombatExtended.AmmoInjectorOptions[defName="ammoInjectorOptions"]/benchesByTag/CE_AmmoCrafting_40k</xpath>
+			<value>
+				<li>GW_IW_WeaponBench</li>
+			</value>
+		</match>
+	</Operation>
+
+</Patch>

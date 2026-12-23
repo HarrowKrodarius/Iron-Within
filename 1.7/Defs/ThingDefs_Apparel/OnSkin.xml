@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Adapted from GrimWorld 40,000 - Angels of Death by the Original GrimWorld Team (CC BY-NC-SA 4.0).
+	The apparel tag GW_SM_FibroVest must stay: GrimWorld Framework's armour restriction looks for it.
+-->
+<Defs>
+
+	<ThingDef Abstract="true" Name="GW_IW_OnSkinBase" ParentName="ApparelMakeableBase">
+		<techLevel>Spacer</techLevel>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+			<skillRequirements>
+				<Crafting>13</Crafting>
+			</skillRequirements>
+			<recipeUsers Inherit="false">
+				<li>GW_IW_ArmorBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<uiIconScale>1.6</uiIconScale>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>1.4</drawSize>
+		</graphicData>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>4500</WorkToMake>
+			<Mass>1</Mass>
+			<EquipDelay>1.5</EquipDelay>
+			<Flammability>0</Flammability>
+			<ArmorRating_Sharp>0.50</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.43</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.38</ArmorRating_Heat>
+			<Insulation_Cold>10</Insulation_Cold>
+			<Insulation_Heat>10</Insulation_Heat>
+		</statBases>
+		<thingCategories Inherit="False">
+			<li>GW_IW_Apparel</li>
+		</thingCategories>
+		<tradeTags>
+			<li>GW_IW_Armor</li>
+		</tradeTags>
+		<apparel>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<countsAsClothingForNudity>true</countsAsClothingForNudity>
+			<tags>
+				<li>GW_IW_OnSkin</li>
+			</tags>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<layers>
+				<li>OnSkin</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_IW_OnSkinBase">
+		<defName>GW_IW_Fibrovest</defName>
+		<label>Iron Warriors fibrovest</label>
+		<description>A vest of sensor fibers worn under power armor. It reads the wearer's nerves and passes every movement on to the armor's artificial muscles.\n\nA true Space Marine has the black carapace for this, an implant below the skin. The fibrovest does the same for those who never received one.</description>
+		<recipeMaker>
+			<researchPrerequisite>GW_IW_LegionForge</researchPrerequisite>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/IronWithin/Fibrovest/Fibrovest</texPath>
+		</graphicData>
+		<costList>
+			<Steel>150</Steel>
+			<HP_Ceramite>50</HP_Ceramite>
+			<ComponentIndustrial>2</ComponentIndustrial>
+			<Synthread>50</Synthread>
+		</costList>
+		<statBases>
+			<MaxHitPoints>270</MaxHitPoints>
+			<WorkToMake>5000</WorkToMake>
+			<Mass>1.5</Mass>
+			<MarketValue>250</MarketValue>
+			<EquipDelay>1.5</EquipDelay>
+			<Flammability>0</Flammability>
+			<ArmorRating_Sharp>0.24</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.12</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.16</ArmorRating_Heat>
+			<Insulation_Cold>6</Insulation_Cold>
+			<Insulation_Heat>8</Insulation_Heat>
+		</statBases>
+		<apparel>
+			<wornGraphicPath>Things/IronWithin/Fibrovest/Fibrovest</wornGraphicPath>
+			<tags>
+				<li>GW_SM_FibroVest</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+
+</Defs>

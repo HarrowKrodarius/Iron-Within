@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Adapted from GrimWorld 40,000 - Angels of Death by the Original GrimWorld Team (CC BY-NC-SA 4.0).
+-->
+<Defs>
+
+	<ThingDef Abstract="true" Name="GW_IW_HelmetBase" ParentName="ArmorHelmetMakeableBase">
+		<thingCategories Inherit="False">
+			<li>GW_IW_Apparel</li>
+		</thingCategories>
+		<techLevel>Spacer</techLevel>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>1.6</drawSize>
+		</graphicData>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+			<skillRequirements>
+				<Crafting>15</Crafting>
+			</skillRequirements>
+			<recipeUsers Inherit="False">
+				<li>GW_IW_ArmorBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<uiIconScale>1.0</uiIconScale>
+		<equippedStatOffsets>
+			<ToxicEnvironmentResistance>0.50</ToxicEnvironmentResistance>
+			<VacuumResistance MayRequire="ludeon.rimworld.odyssey">0.3</VacuumResistance>
+			<HypoxiaResistance MayRequire="kentington.saveourship2">0.25</HypoxiaResistance>
+			<DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance>
+			<VacuumSpeedMultiplier MayRequire="kentington.saveourship2">2</VacuumSpeedMultiplier>
+		</equippedStatOffsets>
+		<tradeTags>
+			<li>GW_IW_Armor</li>
+		</tradeTags>
+		<apparel>
+			<tags>
+				<li>Spacer</li>
+				<li>EVA</li>
+			</tags>
+			<drawData>
+				</drawData>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<countsAsClothingForNudity>false</countsAsClothingForNudity>
+			<bodyPartGroups>
+				<li>FullHead</li>
+			</bodyPartGroups>
+			<layers>
+				<li>EyeCover</li>
+				<li>Overhead</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<comps>
+			<li MayRequire="kentington.saveourship2">
+				<compClass>SaveOurShip2.CompEVA</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!-- ===== Mark IV Maximus ===== -->
+
+	<ThingDef Name="GW_IW_MaximusHelmetBase" ParentName="GW_IW_HelmetBase">
+		<defName>GW_IW_MaximusHelmet</defName>
+		<label>Iron Warriors Maximus helmet</label>
+		<description>A Mark IV helmet with sealed air supply and auto-senses. The lenses glow red from behind bare iron plate.\n\nIron within, iron without.</description>
+		<graphicData>
+			<texPath>Things/IronWithin/Maximus/Helmets/Maximus_helmet_simple_south</texPath>
+		</graphicData>
+		<uiIconPath>Things/IronWithin/Maximus/Helmets/Maximus_helmet_simple_south</uiIconPath>
+		<apparel>
+			<tags>
+				<li>GW_IW_Maximus</li>
+			</tags>
+			<wornGraphicPath>Things/IronWithin/Maximus/Helmets/Maximus_helmet_simple</wornGraphicPath>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<palettePresets>GW_IW_ArmorPalettes</palettePresets>
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(200, 30, 30)</colorC>
+				</defaultPalette>
+			</li>
+		</comps>
+		<equippedStatOffsets>
+			<ToxicEnvironmentResistance>0.25</ToxicEnvironmentResistance>
+			<MoveSpeed>-0.05</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentIndustrial>2</ComponentIndustrial>
+			<ComponentSpacer>1</ComponentSpacer>
+			<Plasteel>40</Plasteel>
+			<HP_Ceramite>40</HP_Ceramite>
+		</costList>
+		<statBases>
+			<WorkToMake>45000</WorkToMake>
+			<MaxHitPoints>320</MaxHitPoints>
+			<Mass>2</Mass>
+			<MarketValue>600</MarketValue>
+			<Flammability>0.2</Flammability>
+			<ArmorRating_Sharp>1.15</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.65</ArmorRating_Heat>
+			<Insulation_Cold>6</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>GW_IW_PowerArmour</researchPrerequisite>
+		</recipeMaker>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_IW_MaximusHelmetBase">
+		<defName>GW_IW_MaximusHelmet_Skull</defName>
+		<label>Iron Warriors Maximus helmet (skull)</label>
+		<graphicData>
+			<texPath>Things/IronWithin/Maximus/Helmets/Maximus_helmet_skull_south</texPath>
+		</graphicData>
+		<uiIconPath>Things/IronWithin/Maximus/Helmets/Maximus_helmet_skull_south</uiIconPath>
+		<apparel>
+			<wornGraphicPath>Things/IronWithin/Maximus/Helmets/Maximus_helmet_skull</wornGraphicPath>
+		</apparel>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_IW_MaximusHelmetBase">
+		<defName>GW_IW_MaximusHelmet_Studded</defName>
+		<label>Iron Warriors Maximus helmet (studded)</label>
+		<graphicData>
+			<texPath>Things/IronWithin/Maximus/Helmets/Maximus_helmet_studs_south</texPath>
+		</graphicData>
+		<uiIconPath>Things/IronWithin/Maximus/Helmets/Maximus_helmet_studs_south</uiIconPath>
+		<apparel>
+			<wornGraphicPath>Things/IronWithin/Maximus/Helmets/Maximus_helmet_studs</wornGraphicPath>
+		</apparel>
+	</ThingDef>
+
+	<!-- ===== Mark VI Corvus ===== -->
+
+	<ThingDef Name="GW_IW_CorvusHelmetBase" ParentName="GW_IW_HelmetBase">
+		<defName>GW_IW_CorvusHelmet</defName>
+		<label>Iron Warriors Corvus helmet</label>
+		<description>A Mark VI helmet. The long snout holds extra filters and sensors, useful in the dust and gas of a long siege.</description>
+		<graphicData>
+			<texPath>Things/IronWithin/Corvus/Helmets/Corvus_helmet_simple_south</texPath>
+		</graphicData>
+		<uiIconPath>Things/IronWithin/Corvus/Helmets/Corvus_helmet_simple_south</uiIconPath>
+		<apparel>
+			<tags>
+				<li>GW_IW_Corvus</li>
+			</tags>
+			<wornGraphicPath>Things/IronWithin/Corvus/Helmets/Corvus_helmet_simple</wornGraphicPath>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<palettePresets>GW_IW_ArmorPalettes</palettePresets>
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(200, 30, 30)</colorC>
+				</defaultPalette>
+			</li>
+		</comps>
+		<equippedStatOffsets>
+			<ToxicEnvironmentResistance>0.25</ToxicEnvironmentResistance>
+			<MoveSpeed>-0.05</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentIndustrial>2</ComponentIndustrial>
+			<ComponentSpacer>1</ComponentSpacer>
+			<Plasteel>40</Plasteel>
+			<HP_Ceramite>40</HP_Ceramite>
+		</costList>
+		<statBases>
+			<WorkToMake>45000</WorkToMake>
+			<MaxHitPoints>320</MaxHitPoints>
+			<Mass>2</Mass>
+			<MarketValue>600</MarketValue>
+			<Flammability>0.2</Flammability>
+			<ArmorRating_Sharp>1.15</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.65</ArmorRating_Heat>
+			<Insulation_Cold>6</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>GW_IW_PowerArmour</researchPrerequisite>
+		</recipeMaker>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_IW_CorvusHelmetBase">
+		<defName>GW_IW_CorvusHelmet_Skull</defName>
+		<label>Iron Warriors Corvus helmet (skull)</label>
+		<graphicData>
+			<texPath>Things/IronWithin/Corvus/Helmets/Corvus_helmet_skull_south</texPath>
+		</graphicData>
+		<uiIconPath>Things/IronWithin/Corvus/Helmets/Corvus_helmet_skull_south</uiIconPath>
+		<apparel>
+			<wornGraphicPath>Things/IronWithin/Corvus/Helmets/Corvus_helmet_skull</wornGraphicPath>
+		</apparel>
+	</ThingDef>
+
+	<!-- ===== Mark VII Aquila ===== -->
+
+	<ThingDef Name="GW_IW_AquilaHelmetBase" ParentName="GW_IW_HelmetBase">
+		<defName>GW_IW_AquilaHelmet</defName>
+		<label>Iron Warriors Mark VII helmet</label>
+		<description>A Mark VII helmet taken from a loyalist and refitted. The auto-senses still work. The prayers once etched on the inside have been filed away.</description>
+		<graphicData>
+			<texPath>Things/IronWithin/Aquila/Helmets/Aquila_helmet_simple_south</texPath>
+		</graphicData>
+		<uiIconPath>Things/IronWithin/Aquila/Helmets/Aquila_helmet_simple_south</uiIconPath>
+		<apparel>
+			<tags>
+				<li>GW_IW_Aquila</li>
+			</tags>
+			<wornGraphicPath>Things/IronWithin/Aquila/Helmets/Aquila_helmet_simple</wornGraphicPath>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<palettePresets>GW_IW_ArmorPalettes</palettePresets>
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(200, 30, 30)</colorC>
+				</defaultPalette>
+			</li>
+		</comps>
+		<equippedStatOffsets>
+			<ToxicEnvironmentResistance>0.25</ToxicEnvironmentResistance>
+			<MoveSpeed>-0.05</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentIndustrial>2</ComponentIndustrial>
+			<ComponentSpacer>1</ComponentSpacer>
+			<Plasteel>40</Plasteel>
+			<HP_Ceramite>40</HP_Ceramite>
+		</costList>
+		<statBases>
+			<WorkToMake>45000</WorkToMake>
+			<MaxHitPoints>320</MaxHitPoints>
+			<Mass>2</Mass>
+			<MarketValue>600</MarketValue>
+			<Flammability>0.2</Flammability>
+			<ArmorRating_Sharp>1.15</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.65</ArmorRating_Heat>
+			<Insulation_Cold>6</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>GW_IW_PowerArmour</researchPrerequisite>
+		</recipeMaker>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_IW_AquilaHelmetBase">
+		<defName>GW_IW_AquilaHelmet_Skull</defName>
+		<label>Iron Warriors Mark VII helmet (skull)</label>
+		<graphicData>
+			<texPath>Things/IronWithin/Aquila/Helmets/Aquila_helmet_skull_south</texPath>
+		</graphicData>
+		<uiIconPath>Things/IronWithin/Aquila/Helmets/Aquila_helmet_skull_south</uiIconPath>
+		<apparel>
+			<wornGraphicPath>Things/IronWithin/Aquila/Helmets/Aquila_helmet_skull</wornGraphicPath>
+		</apparel>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_IW_AquilaHelmetBase">
+		<defName>GW_IW_AquilaHelmet_Studded</defName>
+		<label>Iron Warriors Mark VII helmet (studded)</label>
+		<graphicData>
+			<texPath>Things/IronWithin/Aquila/Helmets/Aquila_helmet_studs_south</texPath>
+		</graphicData>
+		<uiIconPath>Things/IronWithin/Aquila/Helmets/Aquila_helmet_studs_south</uiIconPath>
+		<apparel>
+			<wornGraphicPath>Things/IronWithin/Aquila/Helmets/Aquila_helmet_studs</wornGraphicPath>
+		</apparel>
+	</ThingDef>
+
+	<!-- ===== Terminator ===== -->
+
+	<ThingDef Name="GW_IW_TerminatorHelmetBase" ParentName="GW_IW_HelmetBase">
+		<defName>GW_IW_TerminatorHelmet</defName>
+		<label>Iron Warriors Terminator helmet</label>
+		<description>A thick helmet for Terminator armor, sunk between the shoulder plates. It can take a direct hit from most weapons a man can carry.</description>
+		<graphicData>
+			<texPath>Things/IronWithin/Terminator/Helmets/Terminator_helmet_simple_south</texPath>
+		</graphicData>
+		<uiIconPath>Things/IronWithin/Terminator/Helmets/Terminator_helmet_simple_south</uiIconPath>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<palettePresets>GW_IW_ArmorPalettes</palettePresets>
+				<defaultPalette>
+					<colorA>(118, 123, 130)</colorA>
+					<colorB>(205, 155, 60)</colorB>
+					<colorC>(200, 30, 30)</colorC>
+				</defaultPalette>
+			</li>
+		</comps>
+		<apparel>
+			<drawData>
+				<dataWest>
+					<offset>(-0.01, 0.0, -0.04)</offset>
+				</dataWest>
+				<dataEast>
+					<offset>(-0.01, 0.0, -0.04)</offset>
+				</dataEast>
+			</drawData>
+			<tags>
+				<li>GW_IW_Terminator</li>
+			</tags>
+			<wornGraphicPath>Things/IronWithin/Terminator/Helmets/Terminator_helmet_simple</wornGraphicPath>
+		</apparel>
+		<recipeMaker>
+			<researchPrerequisite>GW_IW_TerminatorArmour</researchPrerequisite>
+		</recipeMaker>
+		<equippedStatOffsets>
+			<ToxicEnvironmentResistance>0.25</ToxicEnvironmentResistance>
+			<MoveSpeed>-0.2</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentIndustrial>10</ComponentIndustrial>
+			<ComponentSpacer>3</ComponentSpacer>
+			<Plasteel>80</Plasteel>
+			<HP_Ceramite>80</HP_Ceramite>
+		</costList>
+		<statBases>
+			<WorkToMake>55000</WorkToMake>
+			<MaxHitPoints>400</MaxHitPoints>
+			<Mass>1</Mass>
+			<MarketValue>750</MarketValue>
+			<Flammability>0.2</Flammability>
+			<ArmorRating_Sharp>1.40</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.55</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.70</ArmorRating_Heat>
+			<Insulation_Cold>6</Insulation_Cold>
+			<Insulation_Heat>4</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_IW_TerminatorHelmetBase">
+		<defName>GW_IW_TerminatorHelmet_Lensed</defName>
+		<label>Iron Warriors Terminator helmet (lenses)</label>
+		<graphicData>
+			<texPath>Things/IronWithin/Terminator/Helmets/Terminator_helmet_withlenses_south</texPath>
+		</graphicData>
+		<uiIconPath>Things/IronWithin/Terminator/Helmets/Terminator_helmet_withlenses_south</uiIconPath>
+		<apparel>
+			<wornGraphicPath>Things/IronWithin/Terminator/Helmets/Terminator_helmet_withlenses</wornGraphicPath>
+		</apparel>
+	</ThingDef>
+
+</Defs>

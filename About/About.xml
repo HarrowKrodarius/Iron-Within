@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>GrimWorld 40,000 - Iron Within [Unofficial]</name>
-  <author>Harrow Krodarius &amp; Original GrimWorld Team</author>
+  <author>Harrow Krodarius</author>
   <packageId>Grimworld.IronWithin</packageId>
   <modVersion>0.1.0</modVersion>
   <supportedVersions>
@@ -39,8 +39,10 @@
   <description>
 The Iron Warriors for GrimWorld 40,000: Chaos Space Marines in dark iron, gold trim and hazard stripes.
 
-IN DEVELOPMENT. This version holds the artwork only; there is nothing to play yet.
+IN DEVELOPMENT. The armor, weapons, workbenches and research are in. The hostile faction is not in yet.
 
-Made by Harrow Krodarius for GrimWorld Unofficial. The armour and weapon artwork is adapted from GrimWorld 40,000 - Angels of Death by the Original GrimWorld Team.
+Made by Harrow Krodarius for GrimWorld Unofficial. The artwork and definitions are adapted from GrimWorld 40,000 - Angels of Death by the Original GrimWorld Team.
+Original mod: https://steamcommunity.com/sharedfiles/filedetails/?id=3119816857
+License: CC BY-NC-SA 4.0
   </description>
 </ModMetaData>
