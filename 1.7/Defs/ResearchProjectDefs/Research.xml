@@ -21,7 +21,7 @@
 	<ResearchProjectDef ParentName="GW_IW_TechBase">
 		<defName>GW_IW_LegionForge</defName>
 		<label>Legion forge</label>
-		<description>Learn how the Iron Warriors make and maintain their arms. Allows the construction of their workbenches and the production of the fibrovest.</description>
+		<description>Learn how the Iron Warriors make and maintain their arms. Allows the construction of their workbenches and the production of the neural harness.</description>
 		<baseCost>4000</baseCost>
 		<prerequisites>
 			<li>AdvancedFabrication</li>

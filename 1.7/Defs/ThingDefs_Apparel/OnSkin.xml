@@ -63,8 +63,8 @@
 
 	<ThingDef ParentName="GW_IW_OnSkinBase">
 		<defName>GW_IW_Fibrovest</defName>
-		<label>Iron Warriors fibrovest</label>
-		<description>A vest of sensor fibers worn under power armor. It reads the wearer's nerves and passes every movement on to the armor's artificial muscles.\n\nA true Space Marine has the black carapace for this, an implant below the skin. The fibrovest does the same for those who never received one.</description>
+		<label>Iron Warriors neural harness</label>
+		<description>A harness of cables and sensor plates, built in the Legion's own forges and worn under power armor. It reads the wearer's nerves and passes every movement on to the armor's artificial muscles.\n\nThe Iron Warriors cut away flesh that the Warp has changed. The harness takes over what the flesh used to do.</description>
 		<recipeMaker>
 			<researchPrerequisite>GW_IW_LegionForge</researchPrerequisite>
 		</recipeMaker>

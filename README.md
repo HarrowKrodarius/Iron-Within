@@ -13,7 +13,7 @@ GrimWorld Unofficial.
 ## Planned first version
 
 - Armour sets: Mark IV Maximus, Mark VI Corvus, Mark VII Aquila and Terminator, with
-  helmets, shoulder pads and backpacks, plus the fibrovest and the assault jump pack.
+  helmets, shoulder pads and backpacks, plus the neural harness and the assault jump pack.
 - 17 weapons, some with black casings and hazard stripes.
 - Two workbenches and four research projects, in a research tab of their own.
 - Combat Extended support, in `1.7/Mods/CombatExtended`.

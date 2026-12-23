@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-	With Angels of Death active, every armour piece is made from the loyalist piece it was stolen from,
+	With Angels of Death active, every armour piece except the neural harness is made from the loyalist piece it was stolen from,
 	plus a little steel and a few components to rework it.
 	Without Angels of Death the original material costs apply, with ceramite from Core Imperialis.
 	Loaded only with Angels of Death (LoadFolders: IfModActive HappyPurging.AgeofDarkness).
@@ -288,19 +288,6 @@
 				<GW_SM_AssaultJumpPack>1</GW_SM_AssaultJumpPack>
 				<Steel>20</Steel>
 				<ComponentIndustrial>2</ComponentIndustrial>
-			</costList>
-		</value>
-	</Operation>
-
-	<!-- ===== Fibrovest ===== -->
-
-	<Operation Class="PatchOperationReplace">
-		<xpath>Defs/ThingDef[defName="GW_IW_Fibrovest"]/costList</xpath>
-		<value>
-			<costList Inherit="False">
-				<GW_SM_FibroVest>1</GW_SM_FibroVest>
-				<Steel>20</Steel>
-				<ComponentIndustrial>1</ComponentIndustrial>
 			</costList>
 		</value>
 	</Operation>
