@@ -38,6 +38,11 @@ The original module metadata identifies:
   from the Terminator shoulder pad.
 - Six weapon pictures were recoloured. Imperial symbols on the bolter, chainsword, heavy
   bolter, storm bolter and heavy flamer were filled in.
+- The workbench pictures were recoloured in iron, with gold trim and hazard stripes. Their
+  eagles and winged skulls were removed.
+- The preview picture combines the pictures of this module with parts of the preview pictures of
+  Angels of Death, Dead Men and Regiments of Renown and with barbed wire and tank traps from
+  Core Imperialis. The round mark in the corner is a variant of the Combat Extended logo.
 - Files were renamed. All other pictures are unchanged.
 - The definitions have new names, labels, descriptions, tags, colours and research. The game
   values are the same as in Angels of Death, apart from a few research and trade settings.

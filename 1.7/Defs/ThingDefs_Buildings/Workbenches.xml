@@ -7,7 +7,7 @@
 	<ThingDef ParentName="GrimworldFabricationBenchBase">
 		<defName>GW_IW_WeaponBench</defName>
 		<label>Iron Warriors weapon workbench</label>
-		<description>A workbench for Space Marine weapons, seized from an Imperial forge. The eagles were left on the crates. Nobody had time to remove them.\n\nThe weapons made here are too heavy for most people to handle without power armor.</description>
+		<description>A workbench for Space Marine weapons, seized from an Imperial forge. The eagles were ground off, and the Legion's hazard stripes were painted on.\n\nThe weapons made here are too heavy for most people to handle without power armor.</description>
 		<designationCategory>Production</designationCategory>
 		<costList>
 			<Steel>100</Steel>
