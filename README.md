@@ -55,9 +55,7 @@ The artwork and the armour, weapon and workbench definitions are adapted from An
 and are used under CC BY-NC-SA 4.0. The Combat Extended values follow Combat Extended's own
 patch for Angels of Death. See [NOTICE.md](NOTICE.md) and [LICENSE](LICENSE).
 
-AI-assisted tools are used during development. The recolouring, the masks and the removal of
-Imperial symbols were made with an AI-assisted script from the original team's artwork; no
-artwork was generated. The maintainer reviews all changes.
+AI-assisted tools are used during development. The maintainer reviews all changes.
 
 This is a non-commercial, unofficial community project. It is not affiliated with or endorsed
 by the Original GrimWorld Team, Ludeon Studios or Games Workshop.
