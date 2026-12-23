@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	With Angels of Death active, every armour piece is made from the loyalist piece it was stolen from,
+	plus a little steel and a few components to rework it.
+	Without Angels of Death the original material costs apply, with ceramite from Core Imperialis.
+	Loaded only with Angels of Death (LoadFolders: IfModActive HappyPurging.AgeofDarkness).
+-->
+<Patch>
+
+	<!-- ===== Armour ===== -->
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="GW_IW_MaximusArmor"]/costList</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_MaximusArmor>1</GW_SM_MaximusArmor>
+				<Steel>60</Steel>
+				<ComponentIndustrial>3</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="GW_IW_CorvusArmor"]/costList</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_CorvusArmor>1</GW_SM_CorvusArmor>
+				<Steel>60</Steel>
+				<ComponentIndustrial>3</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="GW_IW_AquilaArmor"]/costList</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_AquillaArmor>1</GW_SM_AquillaArmor>
+				<Steel>60</Steel>
+				<ComponentIndustrial>3</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<!-- ===== Terminator armour ===== -->
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="GW_IW_TerminatorArmor"]/costList</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_IndomitusTerminatorArmor>1</GW_SM_IndomitusTerminatorArmor>
+				<Steel>100</Steel>
+				<ComponentIndustrial>5</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<!-- ===== Helmets ===== -->
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="GW_IW_MaximusHelmet"]/costList</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_MaximusHelmet_Simple>1</GW_SM_MaximusHelmet_Simple>
+				<Steel>20</Steel>
+				<ComponentIndustrial>1</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_IW_MaximusHelmet_Skull"]</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_MaximusHelmet_Skull>1</GW_SM_MaximusHelmet_Skull>
+				<Steel>20</Steel>
+				<ComponentIndustrial>1</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_IW_MaximusHelmet_Studded"]</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_MaximusHelmet_Studs>1</GW_SM_MaximusHelmet_Studs>
+				<Steel>20</Steel>
+				<ComponentIndustrial>1</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="GW_IW_CorvusHelmet"]/costList</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_CorvusHelmet_Simple>1</GW_SM_CorvusHelmet_Simple>
+				<Steel>20</Steel>
+				<ComponentIndustrial>1</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_IW_CorvusHelmet_Skull"]</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_CorvusHelmet_Skull>1</GW_SM_CorvusHelmet_Skull>
+				<Steel>20</Steel>
+				<ComponentIndustrial>1</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="GW_IW_AquilaHelmet"]/costList</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_AquillaHelmet_Simple>1</GW_SM_AquillaHelmet_Simple>
+				<Steel>20</Steel>
+				<ComponentIndustrial>1</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_IW_AquilaHelmet_Skull"]</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_AquillaHelmet_Skull>1</GW_SM_AquillaHelmet_Skull>
+				<Steel>20</Steel>
+				<ComponentIndustrial>1</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_IW_AquilaHelmet_Studded"]</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_AquillaHelmet_Studs>1</GW_SM_AquillaHelmet_Studs>
+				<Steel>20</Steel>
+				<ComponentIndustrial>1</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="GW_IW_TerminatorHelmet"]/costList</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_TerminatorHelmet_Simple>1</GW_SM_TerminatorHelmet_Simple>
+				<Steel>20</Steel>
+				<ComponentIndustrial>1</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_IW_TerminatorHelmet_Lensed"]</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_TerminatorHelmet_Lensed>1</GW_SM_TerminatorHelmet_Lensed>
+				<Steel>20</Steel>
+				<ComponentIndustrial>1</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<!-- ===== Shoulder pads ===== -->
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_IW_MaximusShoulderPads"]</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_MaximusShoulderPads_TypeA>1</GW_SM_MaximusShoulderPads_TypeA>
+				<Steel>40</Steel>
+				<ComponentIndustrial>1</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_IW_MaximusShoulderPads_Studded"]</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_MaximusShoulderPads_TypeB>1</GW_SM_MaximusShoulderPads_TypeB>
+				<Steel>40</Steel>
+				<ComponentIndustrial>1</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_IW_CorvusShoulderPads"]</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_CorvusShoulderPads_TypeA>1</GW_SM_CorvusShoulderPads_TypeA>
+				<Steel>40</Steel>
+				<ComponentIndustrial>1</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_IW_CorvusShoulderPads_Studded"]</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_CorvusShoulderPads_TypeB>1</GW_SM_CorvusShoulderPads_TypeB>
+				<Steel>40</Steel>
+				<ComponentIndustrial>1</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_IW_AquilaShoulderPads"]</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_AquillaShoulderPads_TypeA>1</GW_SM_AquillaShoulderPads_TypeA>
+				<Steel>40</Steel>
+				<ComponentIndustrial>1</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_IW_AquilaShoulderPads_Studded"]</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_AquillaShoulderPads_TypeB>1</GW_SM_AquillaShoulderPads_TypeB>
+				<Steel>40</Steel>
+				<ComponentIndustrial>1</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_IW_TerminatorShoulderPads"]</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_TerminatorShoulderPads_TypeA>1</GW_SM_TerminatorShoulderPads_TypeA>
+				<Steel>40</Steel>
+				<ComponentIndustrial>1</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<!-- ===== Backpacks and jump pack ===== -->
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="GW_IW_MaximusBackpack"]/costList</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_MaximusBackpack>1</GW_SM_MaximusBackpack>
+				<Steel>20</Steel>
+				<ComponentIndustrial>2</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="GW_IW_CorvusBackpack"]/costList</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_CorvusBackpack>1</GW_SM_CorvusBackpack>
+				<Steel>20</Steel>
+				<ComponentIndustrial>2</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="GW_IW_AquilaBackpack"]/costList</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_AquillaBackpack>1</GW_SM_AquillaBackpack>
+				<Steel>20</Steel>
+				<ComponentIndustrial>2</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="GW_IW_JumpPack"]/costList</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_AssaultJumpPack>1</GW_SM_AssaultJumpPack>
+				<Steel>20</Steel>
+				<ComponentIndustrial>2</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+	<!-- ===== Fibrovest ===== -->
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="GW_IW_Fibrovest"]/costList</xpath>
+		<value>
+			<costList Inherit="False">
+				<GW_SM_FibroVest>1</GW_SM_FibroVest>
+				<Steel>20</Steel>
+				<ComponentIndustrial>1</ComponentIndustrial>
+			</costList>
+		</value>
+	</Operation>
+
+</Patch>

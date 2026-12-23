@@ -27,6 +27,7 @@ GrimWorld Unofficial.
 | Vanilla Expanded Framework | Required |
 | GrimWorld Framework | Required |
 | Core Imperialis | Required |
+| Angels of Death | Optional |
 | Combat Extended | Optional |
 | Ideology | Optional |
 | Biotech | Optional |
@@ -34,8 +35,10 @@ GrimWorld Unofficial.
 | Odyssey | Optional |
 | Save Our Ship 2 | Optional |
 
-Angels of Death is not required. When both are active, nothing is shared or replaced: every
-definition here has its own name, starting with `GW_IW_`.
+Angels of Death is not required, and every definition here has its own name, starting with
+`GW_IW_`. When Angels of Death is active, each armour piece is made from the matching loyalist
+piece. Without it, the armour costs the same materials as in Angels of Death, such as ceramite from
+Core Imperialis.
 
 Package ID: `Grimworld.IronWithin`
 
