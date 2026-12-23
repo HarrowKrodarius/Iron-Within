@@ -8,4 +8,5 @@ Player-facing changes to Iron Within (GrimWorld Unofficial). Versions follow the
 - Iron Warriors artwork for Mark IV, VI, VII and Terminator armour, the jump pack and the weapons.
 - Four armour sets, the fibrovest, the jump pack and 17 weapons can be made and worn.
 - Two workbenches and four research projects, in the Iron Within research tab.
-- Combat Extended support for the armour and weapons.
+- The Iron Warriors as a hostile faction, with nine kinds of marines, and an orbital arms dealer.
+- Combat Extended support for the armour, weapons, spare ammunition and the arms dealer.

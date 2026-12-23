@@ -684,7 +684,7 @@
 			</skillRequirements>
 		</recipeMaker>
 		<weaponTags>
-			<li>GW_IW_Ranged</li>
+			<li>GW_IW_RangedHeavy</li>
 		</weaponTags>
 		<tradeTags>
 			<li>GW_IW_Weapon</li>

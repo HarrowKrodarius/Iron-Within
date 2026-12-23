@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- Loaded only with Ideology. Values from the Imperial faction base of Core Imperialis, without Human Primacy. -->
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/FactionDef[defName="GW_IW_IronWarriors"]</xpath>
+		<value>
+			<requiredMemes>
+				<li>Supremacist</li>
+				<li>Transhumanist</li>
+				<li>Collectivist</li>
+			</requiredMemes>
+			<disallowedPrecepts>
+				<li>Slavery_Classic</li>
+				<li>Slavery_Disapproved</li>
+				<li>Slavery_Horrible</li>
+				<li>Slavery_Abhorrent</li>
+				<li>IdeoDiversity_Abhorrent</li>
+				<li>IdeoDiversity_Horrible</li>
+				<li>ApparelDesired_Strong_Subordinate</li>
+				<li>ApparelDesired_Soft_Subordinate</li>
+				<li>NobleDespisedWeapons</li>
+			</disallowedPrecepts>
+			<structureMemeWeights>
+				<Structure_Ideological>1</Structure_Ideological>
+			</structureMemeWeights>
+		</value>
+	</Operation>
+
+</Patch>

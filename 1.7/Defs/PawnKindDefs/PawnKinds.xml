@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!-- The Iron Warriors, adapted from the Space Marines of Angels of Death. -->
+
+	<PawnKindDef Name="GW_IW_PawnBase" Abstract="True">
+		<race>Human</race>
+		<defaultFactionDef>GW_IW_IronWarriors</defaultFactionDef>
+		<invNutrition>2.55</invNutrition>
+		<chemicalAddictionChance>0</chemicalAddictionChance>
+		<backstoryCryptosleepCommonality>0.08</backstoryCryptosleepCommonality>
+		<itemQuality>Normal</itemQuality>
+		<gearHealthRange>1~1</gearHealthRange>
+		<minGenerationAge>30</minGenerationAge>
+		<maxGenerationAge>45</maxGenerationAge>
+		<combatEnhancingDrugsChance>0</combatEnhancingDrugsChance>
+		<isFighter>true</isFighter>
+		<initialWillRange>13~15</initialWillRange>
+		<initialResistanceRange>25~30</initialResistanceRange>
+		<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+		<techHediffsChance>0.5</techHediffsChance>
+		<techHediffsMoney>1000~2000</techHediffsMoney>
+		<apparelTags>
+			<li>GW_IW_OnSkin</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>GW_IW_Fibrovest</li>
+		</apparelRequired>
+		<techHediffsTags>
+			<li>Advanced</li>
+		</techHediffsTags>
+	</PawnKindDef>
+
+	<!-- Mark IV, Mark VI and Mark VII -->
+
+	<PawnKindDef Name="GW_IW_Maximus" ParentName="GW_IW_PawnBase" Abstract="True">
+		<combatPower>300</combatPower>
+		<weaponMoney>5000~7000</weaponMoney>
+		<apparelMoney>8000~10000</apparelMoney>
+		<apparelTags>
+			<li>GW_IW_Maximus</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>GW_IW_MaximusArmor</li>
+			<li>GW_IW_MaximusHelmet</li>
+			<li>GW_IW_MaximusShoulderPads</li>
+			<li>GW_IW_MaximusBackpack</li>
+		</apparelRequired>
+	</PawnKindDef>
+
+	<PawnKindDef Name="GW_IW_Corvus" ParentName="GW_IW_PawnBase" Abstract="True">
+		<combatPower>300</combatPower>
+		<weaponMoney>5000~7000</weaponMoney>
+		<apparelMoney>8000~10000</apparelMoney>
+		<apparelTags>
+			<li>GW_IW_Corvus</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>GW_IW_CorvusArmor</li>
+			<li>GW_IW_CorvusHelmet</li>
+			<li>GW_IW_CorvusShoulderPads_Studded</li>
+			<li>GW_IW_CorvusBackpack</li>
+		</apparelRequired>
+	</PawnKindDef>
+
+	<PawnKindDef Name="GW_IW_Aquila" ParentName="GW_IW_PawnBase" Abstract="True">
+		<combatPower>300</combatPower>
+		<weaponMoney>5000~7000</weaponMoney>
+		<apparelMoney>8000~10000</apparelMoney>
+		<apparelTags>
+			<li>GW_IW_Aquila</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>GW_IW_AquilaArmor</li>
+			<li>GW_IW_AquilaHelmet_Studded</li>
+			<li>GW_IW_AquilaShoulderPads</li>
+			<li>GW_IW_AquilaBackpack</li>
+		</apparelRequired>
+	</PawnKindDef>
+
+	<!-- Mark IV for the havocs and breachers, Mark VI with a jump pack for the raptors -->
+
+	<PawnKindDef Name="GW_IW_MaximusHavoc" ParentName="GW_IW_PawnBase" Abstract="True">
+		<combatPower>300</combatPower>
+		<weaponMoney>5000~7000</weaponMoney>
+		<apparelMoney>8000~10000</apparelMoney>
+		<apparelTags>
+			<li>GW_IW_Maximus</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>GW_IW_MaximusArmor</li>
+			<li>GW_IW_MaximusHelmet_Skull</li>
+			<li>GW_IW_MaximusShoulderPads_Studded</li>
+			<li>GW_IW_MaximusBackpack</li>
+		</apparelRequired>
+	</PawnKindDef>
+
+	<PawnKindDef Name="GW_IW_MaximusBreacher" ParentName="GW_IW_PawnBase" Abstract="True">
+		<combatPower>300</combatPower>
+		<weaponMoney>5000~7000</weaponMoney>
+		<apparelMoney>8000~10000</apparelMoney>
+		<apparelTags>
+			<li>GW_IW_Maximus</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>GW_IW_MaximusArmor</li>
+			<li>GW_IW_MaximusHelmet_Studded</li>
+			<li>GW_IW_MaximusShoulderPads_Studded</li>
+			<li>GW_IW_MaximusBackpack</li>
+		</apparelRequired>
+	</PawnKindDef>
+
+	<PawnKindDef Name="GW_IW_CorvusRaptor" ParentName="GW_IW_PawnBase" Abstract="True">
+		<combatPower>300</combatPower>
+		<weaponMoney>5000~7000</weaponMoney>
+		<apparelMoney>8000~10000</apparelMoney>
+		<apparelTags>
+			<li>GW_IW_JumpPack</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>GW_IW_CorvusArmor</li>
+			<li>GW_IW_CorvusHelmet_Skull</li>
+			<li>GW_IW_CorvusShoulderPads</li>
+			<li>GW_IW_JumpPack</li>
+		</apparelRequired>
+	</PawnKindDef>
+
+	<!-- Terminators -->
+
+	<PawnKindDef Name="GW_IW_Terminator" ParentName="GW_IW_PawnBase" Abstract="True">
+		<combatPower>600</combatPower>
+		<weaponMoney>12000~14000</weaponMoney>
+		<apparelMoney>18000~20000</apparelMoney>
+		<apparelTags>
+			<li>GW_IW_Terminator</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>GW_IW_TerminatorArmor</li>
+			<li>GW_IW_TerminatorHelmet</li>
+			<li>GW_IW_TerminatorShoulderPads</li>
+		</apparelRequired>
+	</PawnKindDef>
+
+	<PawnKindDef Name="GW_IW_TerminatorRangedBase" ParentName="GW_IW_Terminator" Abstract="True">
+		<label>Iron Warriors Terminator</label>
+		<labelPlural>Iron Warriors Terminators</labelPlural>
+		<weaponTags>
+			<li>GW_IW_TerminatorRanged</li>
+		</weaponTags>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>17~20</range>
+			</li>
+			<li>
+				<skill>Melee</skill>
+				<range>13~15</range>
+			</li>
+		</skills>
+		<disallowedTraits>
+			<li>Brawler</li>
+		</disallowedTraits>
+	</PawnKindDef>
+
+	<!-- Pawns -->
+
+	<PawnKindDef ParentName="GW_IW_Maximus">
+		<defName>GW_IW_LegionaryMaximus</defName>
+		<label>Iron Warriors legionary</label>
+		<labelPlural>Iron Warriors legionaries</labelPlural>
+		<weaponTags>
+			<li>GW_IW_Ranged</li>
+		</weaponTags>
+		<weaponMoney>1200~2000</weaponMoney>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>11~13</range>
+			</li>
+			<li>
+				<skill>Melee</skill>
+				<range>6~8</range>
+			</li>
+		</skills>
+		<disallowedTraits>
+			<li>Brawler</li>
+		</disallowedTraits>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="GW_IW_Corvus">
+		<defName>GW_IW_LegionaryCorvus</defName>
+		<label>Iron Warriors legionary</label>
+		<labelPlural>Iron Warriors legionaries</labelPlural>
+		<weaponTags>
+			<li>GW_IW_Ranged</li>
+		</weaponTags>
+		<weaponMoney>1200~2000</weaponMoney>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>11~13</range>
+			</li>
+			<li>
+				<skill>Melee</skill>
+				<range>6~8</range>
+			</li>
+		</skills>
+		<disallowedTraits>
+			<li>Brawler</li>
+		</disallowedTraits>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="GW_IW_Aquila">
+		<defName>GW_IW_LegionaryAquila</defName>
+		<label>Iron Warriors legionary</label>
+		<labelPlural>Iron Warriors legionaries</labelPlural>
+		<weaponTags>
+			<li>GW_IW_Ranged</li>
+		</weaponTags>
+		<weaponMoney>1200~2000</weaponMoney>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>11~13</range>
+			</li>
+			<li>
+				<skill>Melee</skill>
+				<range>6~8</range>
+			</li>
+		</skills>
+		<disallowedTraits>
+			<li>Brawler</li>
+		</disallowedTraits>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="GW_IW_MaximusHavoc">
+		<defName>GW_IW_Havoc</defName>
+		<label>Iron Warriors havoc</label>
+		<labelPlural>Iron Warriors havocs</labelPlural>
+		<weaponTags>
+			<li>GW_IW_RangedHeavy</li>
+		</weaponTags>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>11~13</range>
+			</li>
+			<li>
+				<skill>Melee</skill>
+				<range>6~8</range>
+			</li>
+		</skills>
+		<disallowedTraits>
+			<li>Brawler</li>
+		</disallowedTraits>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="GW_IW_MaximusBreacher">
+		<defName>GW_IW_Breacher</defName>
+		<label>Iron Warriors breacher</label>
+		<labelPlural>Iron Warriors breachers</labelPlural>
+		<weaponTags>
+			<li>GW_IW_Melee</li>
+		</weaponTags>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>6~8</range>
+			</li>
+			<li>
+				<skill>Melee</skill>
+				<range>11~13</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="GW_IW_CorvusRaptor">
+		<defName>GW_IW_Raptor</defName>
+		<label>Iron Warriors raptor</label>
+		<labelPlural>Iron Warriors raptors</labelPlural>
+		<weaponTags>
+			<li>GW_IW_Melee</li>
+		</weaponTags>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>6~8</range>
+			</li>
+			<li>
+				<skill>Melee</skill>
+				<range>11~13</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="GW_IW_TerminatorRangedBase">
+		<defName>GW_IW_TerminatorRanged</defName>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="GW_IW_Terminator">
+		<defName>GW_IW_TerminatorMelee</defName>
+		<label>Iron Warriors Terminator</label>
+		<labelPlural>Iron Warriors Terminators</labelPlural>
+		<weaponTags>
+			<li>GW_IW_TerminatorMelee</li>
+		</weaponTags>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>13~15</range>
+			</li>
+			<li>
+				<skill>Melee</skill>
+				<range>17~20</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<!-- Leader -->
+
+	<PawnKindDef ParentName="GW_IW_TerminatorRangedBase">
+		<defName>GW_IW_Warsmith</defName>
+		<label>warsmith</label>
+		<labelPlural>warsmiths</labelPlural>
+		<combatPower>700</combatPower>
+		<factionLeader>true</factionLeader>
+		<weaponMoney>20000~25000</weaponMoney>
+		<itemQuality>Excellent</itemQuality>
+		<apparelMoney>25000~27000</apparelMoney>
+		<techHediffsChance>1</techHediffsChance>
+		<techHediffsMoney>15000~20000</techHediffsMoney>
+	</PawnKindDef>
+
+</Defs>

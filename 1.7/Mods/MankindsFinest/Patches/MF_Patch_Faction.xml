@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- Loaded only with Mankind's Finest: Space Marine genes, as in Angels of Death. -->
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/FactionDef[defName="GW_IW_IronWarriors"]</xpath>
+		<value>
+			<xenotypeSet>
+				<xenotypeChances>
+					<BEWH_SpaceMarine>999</BEWH_SpaceMarine>
+				</xenotypeChances>
+			</xenotypeSet>
+		</value>
+	</Operation>
+
+</Patch>

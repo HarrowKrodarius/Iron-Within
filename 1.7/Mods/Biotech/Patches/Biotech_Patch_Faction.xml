@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- Loaded only with Biotech: no children in Iron Warriors raids. -->
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/FactionDef[defName="GW_IW_IronWarriors"]</xpath>
+		<value>
+			<disallowedRaidAgeRestrictions>
+				<li>Children</li>
+			</disallowedRaidAgeRestrictions>
+		</value>
+	</Operation>
+
+</Patch>

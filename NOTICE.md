@@ -31,6 +31,9 @@ The original module metadata identifies:
 - Eridanus
 - atxmatt2510
 
+The faction, pawn kinds and trader are adapted from Angels of Death and Core Imperialis, both by
+the Original GrimWorld Team.
+
 ## Changes made
 
 - New colour masks for the armour pieces, except the Mark IV, VI and VII backpacks, which keep theirs.

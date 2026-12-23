@@ -7,8 +7,8 @@ GrimWorld Unofficial.
 ![Status](https://img.shields.io/badge/Status-In_Development-yellow)
 ![License](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey)
 
-> **In development.** The armour, weapons, workbenches and research are defined but not tested
-> in game yet. The hostile faction is still to come.
+> **In development.** The armour, weapons, workbenches, research and the hostile faction are
+> defined but not tested in game yet.
 
 ## Planned first version
 
@@ -17,7 +17,7 @@ GrimWorld Unofficial.
 - 17 weapons, some with black casings and hazard stripes.
 - Two workbenches and four research projects, in a research tab of their own.
 - Combat Extended support, in `1.7/Mods/CombatExtended`.
-- A hostile Iron Warriors faction that raids the colony (not made yet).
+- A hostile Iron Warriors faction that raids the colony, and an orbital arms dealer.
 
 ## Requirements
 
@@ -28,6 +28,9 @@ GrimWorld Unofficial.
 | GrimWorld Framework | Required |
 | Core Imperialis | Required |
 | Combat Extended | Optional |
+| Ideology | Optional |
+| Biotech | Optional |
+| Mankind's Finest | Optional |
 | Odyssey | Optional |
 | Save Our Ship 2 | Optional |
 
