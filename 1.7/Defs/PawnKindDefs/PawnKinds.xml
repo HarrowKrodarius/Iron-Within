@@ -15,6 +15,7 @@
 		<maxGenerationAge>45</maxGenerationAge>
 		<combatEnhancingDrugsChance>0</combatEnhancingDrugsChance>
 		<isFighter>true</isFighter>
+		<fixedGender>Male</fixedGender>
 		<initialWillRange>13~15</initialWillRange>
 		<initialResistanceRange>25~30</initialResistanceRange>
 		<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
